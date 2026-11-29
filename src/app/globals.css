@@ -109,6 +109,16 @@ body {
   }
 }
 
+/* Intro: hidden before first paint for returning visitors and reduced motion */
+[data-intro="seen"] [data-loader="root"] {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-loader="root"] {
+    display: none;
+  }
+}
+
 /* AI chat: messages rise in, the typing dots pulse, a caret follows the stream */
 @media (prefers-reduced-motion: no-preference) {
   .chat-in {

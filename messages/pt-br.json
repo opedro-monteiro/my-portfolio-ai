@@ -474,7 +474,10 @@
   },
   "Loader": {
     "loading": "Carregando portfólio",
-    "status": "Carregando portfólio"
+    "prompt": "Implemente o site",
+    "spawning": "Iniciando agentes",
+    "implementing": "Agentes implementando",
+    "skip": "Pular intro"
   },
   "Announcement": {
     "label": "Aviso",
