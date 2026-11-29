@@ -59,6 +59,18 @@ html {
   }
 }
 
+/* Lenis owns smoothing while active; native smooth would double it. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+html.lenis:not(.lenis-autoToggle) {
+  scroll-behavior: auto;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
 body {
   background: var(--page);
   color: var(--foreground);
@@ -82,4 +94,11 @@ body {
 }
 ::view-transition-new(root) {
   z-index: 2;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }

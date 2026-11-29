@@ -3,10 +3,12 @@ import { Header } from "@/components/header/Header";
 import { Hero } from "@/components/hero/Hero";
 import { IntroLoader } from "@/components/intro/IntroLoader";
 import { IntroProvider } from "@/components/intro/IntroProvider";
+import { SmoothScroll } from "@/components/providers/SmoothScroll";
 
 export default function HomePage() {
   return (
     <IntroProvider>
+      <SmoothScroll />
       <IntroLoader />
       <AnnouncementBar />
       <div className="relative mx-auto w-full max-w-[1456px] px-2">
