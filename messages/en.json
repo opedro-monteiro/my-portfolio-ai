@@ -35,6 +35,39 @@
     "role": "Applied AI Engineer · End-to-End Software Development",
     "ctaAskAi": "Talk to my AI"
   },
+  "About": {
+    "eyebrow": "02 / About",
+    "title": "From freelance work for small businesses to agentic AI applications.",
+    "bio1": "I'm a software engineer based in Goiânia, Brazil. Since 2022 I've delivered end-to-end systems as a freelancer: catalogs with online payments, management systems and LLM automations that take manual work out of small businesses' operations.",
+    "bio2": "Then came the backend of a CNPq-funded research platform, APIs and mobile apps at Memora, and an AI integration between SAP and a TMS at Sinka. Today at KPIT I own the frontend architecture of an agentic AI application, including streaming interfaces for LangGraph workflows.",
+    "bio3": "Alongside that, I'm doing a postgraduate degree in AI Engineering and keep building my own products, like SmartVidros and imgringo.dev.",
+    "facts": {
+      "base": {
+        "label": "Based in",
+        "value": "Goiânia, Brazil · open to remote"
+      },
+      "now": {
+        "label": "Now",
+        "value": "AI Frontend Developer at KPIT"
+      },
+      "focus": {
+        "label": "Focus",
+        "value": "Applied AI, agentic systems and RAG"
+      },
+      "degree": {
+        "label": "Degree",
+        "value": "Computer Science, PUC Goiás (2025)"
+      },
+      "postgrad": {
+        "label": "Postgrad",
+        "value": "AI Engineering, UNIPDS (finishing 2027)"
+      },
+      "languages": {
+        "label": "Languages",
+        "value": "Portuguese (native) · English (professional)"
+      }
+    }
+  },
   "Header": {
     "about": "About",
     "projects": "Projects",
