@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, type ComponentProps } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import gsap from "gsap";
@@ -12,13 +12,14 @@ import { ThemeToggle } from "./ThemeToggle";
 
 gsap.registerPlugin(useGSAP);
 
-const NAV = ["about", "projects", "skills", "experience", "contact"] as const;
+const NAV = ["about", "projects", "experience", "skills", "contact"] as const;
 const LOCALE_LABEL: Record<string, string> = { en: "EN", "pt-br": "PT" };
 const GITHUB_URL = "https://github.com/opedro-monteiro";
 const RESUME_URL = "/Profile.pdf";
 
 const FOCUS =
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
+const NAV_LINK = `inline-flex items-center rounded-[7px] px-3 py-[7px] text-[13.5px] leading-none text-muted-foreground transition-colors duration-200 hover:bg-foreground/[0.06] hover:text-foreground ${FOCUS}`;
 const UTILITY_LINK = `rounded-[6px] text-[13px] leading-none text-muted-foreground transition-colors hover:text-foreground ${FOCUS}`;
 
 /** Drawn from public/github.svg as a mask, so it takes the text colour (white on dark, black on light). */
@@ -48,10 +49,25 @@ function ArrowRightIcon() {
   );
 }
 
+/**
+ * In-page anchor on the home page (smooth scroll via Lenis); on any other page
+ * (e.g. /blog) it navigates back home to that section.
+ */
+function SectionLink({
+  id,
+  onHome,
+  ...props
+}: { id: string; onHome: boolean } & Omit<ComponentProps<"a">, "href">) {
+  if (onHome) return <a href={`#${id}`} {...props} />;
+  return <Link href={`/#${id}`} {...props} />;
+}
+
 export function Header() {
   const t = useTranslations("Header");
   const locale = useLocale();
   const pathname = usePathname();
+  const onHome = pathname === "/";
+  const onBlog = pathname.startsWith("/blog");
   const { ready, replayKey } = useIntro();
   const [open, setOpen] = useState(false);
 
@@ -122,8 +138,9 @@ export function Header() {
       ref={root}
       className="sticky top-0 z-50 flex h-(--nav-height) w-full items-center gap-5 border-b border-border bg-background/90 px-[18px] backdrop-blur-md print:hidden lg:px-11"
     >
-      <a
-        href="#home"
+      <SectionLink
+        id="home"
+        onHome={onHome}
         data-header="logo"
         aria-label={t("home")}
         className={`flex shrink-0 items-center gap-2.5 rounded-[7px] leading-none ${FOCUS}`}
@@ -139,20 +156,26 @@ export function Header() {
         <span className="text-[15.5px] font-bold leading-none tracking-[-0.01em]">
           <span className="font-mono">Monteiro</span>Dev
         </span>
-      </a>
+      </SectionLink>
 
       <nav aria-label={t("navLabel")} className="hidden items-center lg:flex">
         <ul className="flex items-center gap-0.5">
           {NAV.map((key) => (
             <li key={key} data-header="item">
-              <a
-                href={`#${key}`}
-                className={`inline-flex items-center rounded-[7px] px-3 py-[7px] text-[13.5px] leading-none text-muted-foreground transition-colors duration-200 hover:bg-foreground/[0.06] hover:text-foreground ${FOCUS}`}
-              >
+              <SectionLink id={key} onHome={onHome} className={NAV_LINK}>
                 {t(key)}
-              </a>
+              </SectionLink>
             </li>
           ))}
+          <li data-header="item">
+            <Link
+              href="/blog"
+              aria-current={onBlog ? "page" : undefined}
+              className={`${NAV_LINK} ${onBlog ? "bg-foreground/[0.06] text-foreground" : ""}`}
+            >
+              {t("blog")}
+            </Link>
+          </li>
         </ul>
       </nav>
 
@@ -204,15 +227,16 @@ export function Header() {
           </a>
         </li>
         <li data-header="util">
-          <a
-            href="#contact"
+          <SectionLink
+            id="contact"
+            onHome={onHome}
             className={`group inline-flex items-center gap-2 rounded-[8px] bg-primary px-3.5 py-2 text-[13px] font-bold leading-none text-primary-foreground transition hover:brightness-110 ${FOCUS}`}
           >
             {t("cta")}
             <span className="transition-transform duration-200 group-hover:translate-x-0.5">
               <ArrowRightIcon />
             </span>
-          </a>
+          </SectionLink>
         </li>
       </ul>
 
@@ -253,27 +277,39 @@ export function Header() {
         <ul className="flex flex-col text-lg">
           {NAV.map((key) => (
             <li key={key} data-header="mobile-item">
-              <a
-                href={`#${key}`}
+              <SectionLink
+                id={key}
+                onHome={onHome}
                 onClick={closeMenu}
                 className="block border-b border-border py-3"
               >
                 {t(key)}
-              </a>
+              </SectionLink>
             </li>
           ))}
+          <li data-header="mobile-item">
+            <Link
+              href="/blog"
+              onClick={closeMenu}
+              aria-current={onBlog ? "page" : undefined}
+              className="block border-b border-border py-3"
+            >
+              {t("blog")}
+            </Link>
+          </li>
           <li
             data-header="mobile-item"
             className="flex flex-wrap items-center gap-x-5 gap-y-3 pt-5"
           >
-            <a
-              href="#contact"
+            <SectionLink
+              id="contact"
+              onHome={onHome}
               onClick={closeMenu}
               className="inline-flex items-center gap-2 rounded-[8px] bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground"
             >
               {t("cta")}
               <ArrowRightIcon />
-            </a>
+            </SectionLink>
             <a
               href={GITHUB_URL}
               target="_blank"

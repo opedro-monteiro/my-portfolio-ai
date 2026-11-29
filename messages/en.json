@@ -470,7 +470,8 @@
     "github": "GitHub",
     "resume": "Resume",
     "themeToLight": "Switch to light theme",
-    "themeToDark": "Switch to dark theme"
+    "themeToDark": "Switch to dark theme",
+    "blog": "Blog"
   },
   "Loader": {
     "loading": "Loading portfolio",

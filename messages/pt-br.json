@@ -470,7 +470,8 @@
     "github": "GitHub",
     "resume": "Currículo",
     "themeToLight": "Mudar para o tema claro",
-    "themeToDark": "Mudar para o tema escuro"
+    "themeToDark": "Mudar para o tema escuro",
+    "blog": "Blog"
   },
   "Loader": {
     "loading": "Carregando portfólio",
