@@ -7,6 +7,7 @@ import { Hero } from "@/components/hero/Hero";
 import { IntroLoader } from "@/components/intro/IntroLoader";
 import { IntroProvider } from "@/components/intro/IntroProvider";
 import { Projects } from "@/components/projects/Projects";
+import { Skills } from "@/components/skills/Skills";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 
 export default function HomePage() {
@@ -24,6 +25,7 @@ export default function HomePage() {
             <Beyond />
             <Projects />
             <Experience />
+            <Skills />
           </main>
         </div>
       </div>

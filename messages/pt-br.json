@@ -372,6 +372,41 @@
       }
     }
   },
+  "Skills": {
+    "eyebrow": "06 / Ecossistema",
+    "title": "Cada tecnologia, com o lugar onde ela foi usada.",
+    "intro": "Passe o mouse ou toque numa tecnologia para ver as experiências e os projetos em que ela entrou. Só aparece o que tem prova.",
+    "usedIn": "Onde usei",
+    "chipLabel": "{name}: {count, plural, one {# lugar onde usei} other {# lugares onde usei}}",
+    "popoverLabel": "Onde usei {name}",
+    "kinds": {
+      "experience": "Experiência",
+      "product": "Projeto",
+      "repo": "Projeto",
+      "routine": "Rotina",
+      "private": "Privado",
+      "challenge": "Desafio"
+    },
+    "sources": {
+      "portfolio": "Este portfólio",
+      "routine": "Uso diário",
+      "kpitDs": "KPIT · Biblioteca de componentes"
+    },
+    "domains": {
+      "ai": "IA aplicada",
+      "agentic": "Engenharia com agentes",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "auth": "Auth & Pagamentos",
+      "data": "Dados",
+      "infra": "Infra & Observabilidade",
+      "quality": "Qualidade"
+    },
+    "practices": {
+      "title": "Práticas",
+      "body": "System Design antes do código, TDD e DDD onde o domínio pede, evals e red teaming para validar agentes de IA, e decisões de custo de tokens entre tamanho de contexto e número de chamadas."
+    }
+  },
   "Header": {
     "about": "Sobre",
     "projects": "Projetos",

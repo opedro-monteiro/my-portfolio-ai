@@ -372,6 +372,41 @@
       }
     }
   },
+  "Skills": {
+    "eyebrow": "06 / Tech Ecosystem",
+    "title": "Every technology, with where I actually used it.",
+    "intro": "Hover or tap a technology to see the roles and projects it shipped in. Only what has evidence is listed.",
+    "usedIn": "Where I used it",
+    "chipLabel": "{name}: {count, plural, one {# place I used it} other {# places I used it}}",
+    "popoverLabel": "Where I used {name}",
+    "kinds": {
+      "experience": "Role",
+      "product": "Project",
+      "repo": "Project",
+      "routine": "Routine",
+      "private": "Private",
+      "challenge": "Challenge"
+    },
+    "sources": {
+      "portfolio": "This portfolio",
+      "routine": "Daily use",
+      "kpitDs": "KPIT · Component library"
+    },
+    "domains": {
+      "ai": "Applied AI",
+      "agentic": "Agentic engineering",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "auth": "Auth & Payments",
+      "data": "Data",
+      "infra": "Infra & Observability",
+      "quality": "Quality"
+    },
+    "practices": {
+      "title": "Practices",
+      "body": "System design before code, TDD and DDD where the domain calls for it, evals and red teaming to validate AI agents, and token cost decisions between context size and number of calls."
+    }
+  },
   "Header": {
     "about": "About",
     "projects": "Projects",
