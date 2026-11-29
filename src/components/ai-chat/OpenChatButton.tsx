@@ -4,7 +4,6 @@ import type { ComponentProps } from "react";
 import type { ChatProjectId } from "@/lib/ai/chat-limits";
 import { useOpenChat } from "./ChatProvider";
 
-/** A button that opens the site chat. Lets server components open it too. */
 export function OpenChatButton({
   projectId,
   onClick,

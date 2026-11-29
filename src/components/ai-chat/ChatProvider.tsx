@@ -1,6 +1,13 @@
 "use client";
 
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useMemo,
+  useState,
+  type ReactNode,
+} from "react";
 import type { ChatProjectId } from "@/lib/ai/chat-limits";
 import { ChatDialog } from "./ChatDialog";
 
@@ -14,13 +21,11 @@ export function useOpenChat(): OpenChat {
   return open;
 }
 
-/** One chat for the whole site: any button can open it, with or without a project in focus. */
-export function ChatProvider({ children }: { children: ReactNode }) {
+export function ChatProvider({ children }: Readonly<{ children: ReactNode }>) {
   const [open, setOpen] = useState(false);
   const [projectId, setProjectId] = useState<ChatProjectId | undefined>();
 
   const openChat = useCallback<OpenChat>((options) => {
-    // The general buttons keep the current focus; a project button switches to it
     if (options?.projectId) setProjectId(options.projectId);
     setOpen(true);
   }, []);

@@ -530,5 +530,35 @@
       "screenshot": "Show image {n}",
       "role": "Role"
     }
+  },
+  "Blog": {
+    "eyebrow": "Notes · Engineering & applied AI",
+    "title": "Blog",
+    "intro": "How I build software with AI in the loop: the workflow, the architecture behind my projects and the experiments in my lab.",
+    "listLabel": "Posts",
+    "read": "Read",
+    "back": "All posts",
+    "status": {
+      "published": "Published",
+      "draft": "In progress"
+    },
+    "empty": {
+      "eyebrow": "Being written",
+      "text": "This post is still being written. Check back soon — or ask the AI on the home page about the topic in the meantime."
+    },
+    "posts": {
+      "how-i-use-ai": {
+        "title": "How I use AI day to day",
+        "summary": "From preparing the codebase to reviewing PRs: skills, grilling sessions, specs to tickets and an Opus orchestrator delegating to sub-agents."
+      },
+      "archbim-architecture": {
+        "title": "The architecture behind ArchBIM",
+        "summary": "The technical decisions and structure behind ArchBIM."
+      },
+      "personal-rag": {
+        "title": "My personal RAG with LangChain, a vector database and local AI",
+        "summary": "Building a retrieval-augmented assistant over my own knowledge base, running models locally."
+      }
+    }
   }
 }

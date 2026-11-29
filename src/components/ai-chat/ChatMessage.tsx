@@ -15,11 +15,21 @@ import { ProjectCard } from "./cards/ProjectCard";
 import { CardSkeleton } from "./cards/shared";
 import { SkillsCard } from "./cards/SkillsCard";
 
-const CARD_TOOLS = ["tool-showProject", "tool-showSkills", "tool-showExperience", "tool-showContact"];
+const CARD_TOOLS = [
+  "tool-showProject",
+  "tool-showSkills",
+  "tool-showExperience",
+  "tool-showContact",
+];
 
 type ToolPart = {
   type: string;
-  state: "input-streaming" | "input-available" | "output-available" | "output-error" | string;
+  state:
+    | "input-streaming"
+    | "input-available"
+    | "output-available"
+    | "output-error"
+    | string;
   output?: unknown;
 };
 
@@ -29,7 +39,8 @@ const LINK = /(https?:\/\/[^\s)]+[^\s).,;:!?]|[\w.+-]+@[\w-]+\.[\w.-]*\w)/g;
 function linkify(text: string): ReactNode[] {
   return text.split(LINK).map((part, i) => {
     if (i % 2 === 0) return <Fragment key={i}>{part}</Fragment>;
-    const href = part.includes("@") && !part.startsWith("http") ? `mailto:${part}` : part;
+    const href =
+      part.includes("@") && !part.startsWith("http") ? `mailto:${part}` : part;
     return (
       <a
         key={i}
@@ -49,7 +60,8 @@ function Card({ part, onLeave }: { part: ToolPart; onLeave: () => void }) {
 
   if (part.state === "output-error")
     return <p className="text-[13px] text-muted-foreground">{t("failed")}</p>;
-  if (part.state !== "output-available") return <CardSkeleton label={t("loading")} />;
+  if (part.state !== "output-available")
+    return <CardSkeleton label={t("loading")} />;
 
   switch (part.type) {
     case "tool-showProject":
@@ -59,7 +71,9 @@ function Card({ part, onLeave }: { part: ToolPart; onLeave: () => void }) {
     case "tool-showExperience":
       return <ExperienceCard data={part.output as ExperienceCardData} />;
     case "tool-showContact":
-      return <ContactCard data={part.output as ContactCardData} onLeave={onLeave} />;
+      return (
+        <ContactCard data={part.output as ContactCardData} onLeave={onLeave} />
+      );
     default:
       return null;
   }
@@ -78,7 +92,9 @@ export function ChatMessage({
   const t = useTranslations("Chat");
 
   if (message.role === "user") {
-    const text = message.parts.map((p) => (p.type === "text" ? p.text : "")).join("");
+    const text = message.parts
+      .map((p) => (p.type === "text" ? p.text : ""))
+      .join("");
     return (
       <li className="chat-in flex justify-end">
         <p className="sr-only">{t("you")}:</p>
@@ -93,7 +109,10 @@ export function ChatMessage({
 
   return (
     <li className="chat-in flex items-start gap-3">
-      <span aria-hidden className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-primary/15 font-mono text-[10px] font-semibold text-primary-text">
+      <span
+        aria-hidden
+        className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-primary/15 font-mono text-[10px] font-semibold text-primary-text"
+      >
         AI
       </span>
       <div className="min-w-0 flex-1 space-y-2">
@@ -102,19 +121,32 @@ export function ChatMessage({
           if (CARD_TOOLS.includes(part.type))
             return <Card key={i} part={part as ToolPart} onLeave={onLeave} />;
           if (part.type === "tool-getInformation") {
-            const done = part.state === "output-available" || part.state === "output-error";
+            const done =
+              part.state === "output-available" ||
+              part.state === "output-error";
             return (
-              <p key={i} className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">
-                <span aria-hidden className={`size-1.5 rounded-full ${done ? "bg-primary" : "chat-dot bg-muted-foreground"}`} />
+              <p
+                key={i}
+                className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground"
+              >
+                <span
+                  aria-hidden
+                  className={`size-1.5 rounded-full ${done ? "bg-primary" : "chat-dot bg-muted-foreground"}`}
+                />
                 {done ? t("searched") : t("searching")}
               </p>
             );
           }
           if (part.type !== "text" || !part.text) return null;
           return (
-            <p key={i} className="whitespace-pre-wrap break-words text-[15px] leading-[1.6] text-pretty">
+            <p
+              key={i}
+              className="whitespace-pre-wrap break-words text-[15px] leading-[1.6] text-pretty"
+            >
               {linkify(part.text)}
-              {streaming && i === lastText && <span aria-hidden className="chat-caret" />}
+              {streaming && i === lastText && (
+                <span aria-hidden className="chat-caret" />
+              )}
             </p>
           );
         })}

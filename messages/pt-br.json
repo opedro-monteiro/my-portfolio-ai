@@ -530,5 +530,35 @@
       "screenshot": "Ver imagem {n}",
       "role": "Papel"
     }
+  },
+  "Blog": {
+    "eyebrow": "Notas · Engenharia & IA aplicada",
+    "title": "Blog",
+    "intro": "Como eu construo software com IA no processo: o fluxo de trabalho, a arquitetura dos meus projetos e os experimentos do meu lab.",
+    "listLabel": "Posts",
+    "read": "Ler",
+    "back": "Todos os posts",
+    "status": {
+      "published": "Publicado",
+      "draft": "Em produção"
+    },
+    "empty": {
+      "eyebrow": "Em escrita",
+      "text": "Este post ainda está sendo escrito. Volte em breve — ou, enquanto isso, pergunte à IA da página inicial sobre o tema."
+    },
+    "posts": {
+      "how-i-use-ai": {
+        "title": "Como eu uso IA no dia a dia",
+        "summary": "Da preparação da codebase à revisão de PRs: skills, sessões de grill, specs em tickets e um orquestrador Opus delegando para sub-agents."
+      },
+      "archbim-architecture": {
+        "title": "A arquitetura por trás do ArchBIM",
+        "summary": "As decisões técnicas e a estrutura por trás do ArchBIM."
+      },
+      "personal-rag": {
+        "title": "Meu RAG pessoal com LangChain, banco vetorial e IA local",
+        "summary": "Construindo um assistente com recuperação sobre minha própria base de conhecimento, rodando modelos localmente."
+      }
+    }
   }
 }

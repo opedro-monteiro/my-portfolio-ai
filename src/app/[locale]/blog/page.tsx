@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
-import { Header } from "@/components/header/Header";
+import { getTranslations } from "next-intl/server";
+import { BlogFrame } from "@/components/blog/BlogFrame";
+import { BlogList } from "@/components/blog/BlogList";
 
-export const metadata: Metadata = {
-  title: "Blog · MonteiroDev",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("Blog");
+  return { title: `${t("title")} · MonteiroDev`, description: t("intro") };
+}
 
-/** Placeholder: intentionally empty until the blog has content. */
 export default function BlogPage() {
   return (
-    <div className="relative mx-auto flex w-full max-w-[1456px] flex-1 flex-col px-2">
-      <div className="flex flex-1 flex-col border-x border-border bg-background print:border-none">
-        <Header />
-        <main className="flex-1" />
-      </div>
-    </div>
+    <BlogFrame>
+      <BlogList />
+    </BlogFrame>
   );
 }
