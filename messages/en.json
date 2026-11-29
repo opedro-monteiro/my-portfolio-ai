@@ -172,6 +172,206 @@
     },
     "viewCode": "View on GitHub"
   },
+  "Experience": {
+    "eyebrow": "05 / Engineering Journey",
+    "title": "The commit history so far.",
+    "intro": "From teaching assistant to frontend engineer on an international team. Each branch is a role, project or result along the way.",
+    "scrollHint": "Keep scrolling",
+    "now": "Now",
+    "kinds": {
+      "education": "Education",
+      "work": "Work"
+    },
+    "items": {
+      "puc": {
+        "type": "Bachelor's degree",
+        "title": "B.Sc. in Computer Science",
+        "org": "PUC Goiás",
+        "period": "2020 – 2025",
+        "branches": {
+          "monitorFund": {
+            "title": "Teaching assistant · Fundamentals of Computing"
+          },
+          "monitorLab": {
+            "title": "Teaching assistant · Programming Lab"
+          }
+        }
+      },
+      "efg": {
+        "type": "Technical course",
+        "title": "Web & Mobile Development",
+        "org": "EFG",
+        "period": "2022",
+        "branches": {
+          "barber": {
+            "title": "Final project · Barbershop aggregator",
+            "detail": "Multi-tenant platform built with React, Node.js, TypeScript and PostgreSQL."
+          },
+          "artvidros": {
+            "title": "Artvidros Desktop",
+            "detail": "Quote calculator and sales control with a Windows installer. C++, Qt, CMake, SQLite, HTML/CSS."
+          }
+        }
+      },
+      "freelance": {
+        "type": "Self-employed",
+        "title": "Full Stack Developer",
+        "org": "Freelance · Remote",
+        "period": "Jan 2022 – Jan 2026",
+        "branches": {
+          "saas": {
+            "title": "Multi-tenant SaaS for glass shops",
+            "detail": "Pricing, quotes, inventory and operations in one product (SmartVidros)."
+          },
+          "ecommerce": {
+            "title": "E-commerce with Next.js and Stripe",
+            "detail": "Storefront and payment flow delivered end to end.",
+            "metric": "20+ orders on day one"
+          },
+          "catalog": {
+            "title": "Digital catalog with online ordering",
+            "detail": "Reduced manual order handling over WhatsApp."
+          }
+        }
+      },
+      "sefaz": {
+        "type": "Full-time · On-site",
+        "title": "IT Assistant",
+        "org": "Secretaria da Economia de Goiás",
+        "period": "Aug 2023 – Jul 2024",
+        "branches": {
+          "dashboards": {
+            "title": "KPI dashboards",
+            "detail": "Power BI and Python for performance tracking."
+          },
+          "desktop": {
+            "title": "Spreadsheet automation app",
+            "detail": "Python desktop tool that merges spreadsheets and removes manual work."
+          },
+          "platform": {
+            "title": "Process generation platform",
+            "detail": "Web app that drafts initiative supplementation processes in the official format."
+          }
+        }
+      },
+      "cnpq": {
+        "type": "Part-time · Remote",
+        "title": "Backend Engineer",
+        "org": "CNPq · Lion X Pro",
+        "period": "Oct 2023 – Sep 2024",
+        "branches": {
+          "lead": {
+            "title": "Technical lead on a BIM + BEM platform",
+            "detail": "Requirements gathering and backend architecture for Lion X Pro."
+          },
+          "apis": {
+            "title": "3D processing APIs",
+            "detail": "NestJS pipelines for 3D files and energy analysis."
+          },
+          "data": {
+            "title": "Data model and AI insights",
+            "detail": "MongoDB structures and AI-driven energy performance insights."
+          }
+        }
+      },
+      "memora": {
+        "type": "Part-time · Hybrid",
+        "title": "Full Stack Developer",
+        "org": "Memora Processos Inovadores",
+        "period": "Aug 2024 – Jul 2025",
+        "branches": {
+          "notify": {
+            "title": "Notification system",
+            "detail": "SMS and offline push notifications with Expo and React Native."
+          },
+          "docs": {
+            "title": "Document automation",
+            "detail": "Technical documents converted from .rtf to DOCX/PDF automatically."
+          },
+          "apps": {
+            "title": "Enterprise web and mobile apps",
+            "detail": "REST APIs in Spring Boot, interfaces in Angular."
+          }
+        }
+      },
+      "sinka": {
+        "type": "Contractor · Hybrid",
+        "title": "Mid-Level Full Stack Developer",
+        "org": "Sinka Logistics Solutions",
+        "period": "Jun 2025 – Feb 2026",
+        "branches": {
+          "requests": {
+            "title": "React Query refactor",
+            "detail": "Smart caching and critical component optimization in the TMS.",
+            "metric": "−50% API requests"
+          },
+          "sap": {
+            "title": "SAP B1 integration",
+            "detail": "Built the integration and supported the technical negotiation that closed the contract."
+          },
+          "workflow": {
+            "title": "Approval workflow and loading queue",
+            "detail": "Reusable approval component with hierarchy limits; drag-and-drop loading kanban."
+          }
+        }
+      },
+      "postgrad": {
+        "type": "Postgraduate",
+        "title": "AI Engineering",
+        "org": "UNIPDS",
+        "period": "2026 – 2027 (in progress)",
+        "branches": {
+          "whatsapp": {
+            "title": "AI automation that replies on WhatsApp"
+          },
+          "langgraph": {
+            "title": "LangChain and LangGraph projects"
+          },
+          "rag": {
+            "title": "My Personal RAG"
+          },
+          "medical": {
+            "title": "Medical Appointment"
+          },
+          "mcp": {
+            "title": "My MCP"
+          },
+          "localLlm": {
+            "title": "Local LLM API"
+          }
+        }
+      },
+      "kpit": {
+        "type": "Full-time · Remote",
+        "title": "Software Engineer II (Frontend)",
+        "org": "KPIT",
+        "period": "Apr 2026 – Present",
+        "branches": {
+          "ai": {
+            "title": "AI-powered frontend",
+            "detail": "AI APIs, Python services, LangGraph agents."
+          },
+          "perf": {
+            "title": "Rendering performance",
+            "detail": "Memoization and component architecture.",
+            "metric": "56 → 16 ms"
+          },
+          "designSystem": {
+            "title": "Company-wide component library",
+            "detail": "Shared lib with Base UI, React and Storybook."
+          },
+          "refactor": {
+            "title": "1,600-line refactor",
+            "detail": "3 hooks, ~300-line core, 2 compound components."
+          },
+          "boilerplate": {
+            "title": "Enterprise frontend boilerplate",
+            "detail": "Vite, TanStack Query, Zustand, Vitest, Playwright."
+          }
+        }
+      }
+    }
+  },
   "Header": {
     "about": "About",
     "projects": "Projects",

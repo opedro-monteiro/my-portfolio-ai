@@ -172,6 +172,206 @@
     },
     "viewCode": "Ver no GitHub"
   },
+  "Experience": {
+    "eyebrow": "05 / Trajetória",
+    "title": "O histórico de commits até aqui.",
+    "intro": "De monitor na graduação a engenheiro frontend em um time internacional. Cada branch é um papel, projeto ou resultado no caminho.",
+    "scrollHint": "Continue rolando",
+    "now": "Atual",
+    "kinds": {
+      "education": "Formação",
+      "work": "Trabalho"
+    },
+    "items": {
+      "puc": {
+        "type": "Graduação",
+        "title": "Bacharelado em Ciência da Computação",
+        "org": "PUC Goiás",
+        "period": "2020 – 2025",
+        "branches": {
+          "monitorFund": {
+            "title": "Monitoria · Fundamentos da Computação"
+          },
+          "monitorLab": {
+            "title": "Monitoria · Laboratório de Programação"
+          }
+        }
+      },
+      "efg": {
+        "type": "Curso técnico",
+        "title": "Desenvolvimento Web e Mobile",
+        "org": "EFG",
+        "period": "2022",
+        "branches": {
+          "barber": {
+            "title": "Projeto final · Agregador de barbearias",
+            "detail": "Plataforma multi-tenant com React, Node.js, TypeScript e PostgreSQL."
+          },
+          "artvidros": {
+            "title": "Artvidros Desktop",
+            "detail": "Calculadora de orçamentos e controle de vendas com instalador .exe. C++, Qt, CMake, SQLite, HTML/CSS."
+          }
+        }
+      },
+      "freelance": {
+        "type": "Autônomo",
+        "title": "Desenvolvedor Full Stack",
+        "org": "Freelance · Remoto",
+        "period": "jan 2022 – jan 2026",
+        "branches": {
+          "saas": {
+            "title": "SaaS multi-tenant para vidraçarias",
+            "detail": "Precificação, orçamentos, estoque e operação em um só produto (SmartVidros)."
+          },
+          "ecommerce": {
+            "title": "E-commerce com Next.js e Stripe",
+            "detail": "Loja e fluxo de pagamento entregues de ponta a ponta.",
+            "metric": "20+ pedidos no 1º dia"
+          },
+          "catalog": {
+            "title": "Catálogo digital com pedidos online",
+            "detail": "Reduziu a demanda manual de pedidos pelo WhatsApp."
+          }
+        }
+      },
+      "sefaz": {
+        "type": "Tempo integral · Presencial",
+        "title": "Assistente de TI",
+        "org": "Secretaria da Economia de Goiás",
+        "period": "ago 2023 – jul 2024",
+        "branches": {
+          "dashboards": {
+            "title": "Dashboards de indicadores",
+            "detail": "Power BI e Python para acompanhamento de desempenho."
+          },
+          "desktop": {
+            "title": "App de automação de planilhas",
+            "detail": "Ferramenta desktop em Python que concatena planilhas e elimina trabalho manual."
+          },
+          "platform": {
+            "title": "Plataforma de geração de processos",
+            "detail": "Web app que gera processos de suplementação de iniciativas no formato oficial."
+          }
+        }
+      },
+      "cnpq": {
+        "type": "Meio período · Remoto",
+        "title": "Backend Engineer",
+        "org": "CNPq · Lion X Pro",
+        "period": "out 2023 – set 2024",
+        "branches": {
+          "lead": {
+            "title": "Liderança técnica em plataforma BIM + BEM",
+            "detail": "Levantamento de requisitos e arquitetura de backend do Lion X Pro."
+          },
+          "apis": {
+            "title": "APIs de processamento 3D",
+            "detail": "Pipelines em NestJS para arquivos 3D e análise energética."
+          },
+          "data": {
+            "title": "Modelagem de dados e insights com IA",
+            "detail": "Estruturas em MongoDB e insights de desempenho energético com IA."
+          }
+        }
+      },
+      "memora": {
+        "type": "Meio período · Híbrido",
+        "title": "Desenvolvedor Full Stack",
+        "org": "Memora Processos Inovadores",
+        "period": "ago 2024 – jul 2025",
+        "branches": {
+          "notify": {
+            "title": "Sistema de notificações",
+            "detail": "SMS e push offline com Expo e React Native."
+          },
+          "docs": {
+            "title": "Automação de documentos",
+            "detail": "Documentos técnicos convertidos de .rtf para DOCX/PDF automaticamente."
+          },
+          "apps": {
+            "title": "Apps web e mobile corporativos",
+            "detail": "APIs REST em Spring Boot e interfaces em Angular."
+          }
+        }
+      },
+      "sinka": {
+        "type": "Terceirizado · Híbrido",
+        "title": "Desenvolvedor Full Stack Pleno",
+        "org": "Sinka Logistics Solutions",
+        "period": "jun 2025 – fev 2026",
+        "branches": {
+          "requests": {
+            "title": "Refatoração com React Query",
+            "detail": "Cache inteligente e otimização de componentes críticos do TMS.",
+            "metric": "−50% requisições"
+          },
+          "sap": {
+            "title": "Integração com SAP B1",
+            "detail": "Construí a integração e apoiei a negociação técnica que fechou o contrato."
+          },
+          "workflow": {
+            "title": "Fluxo de aprovação e fila de carregamento",
+            "detail": "Componente reutilizável de aprovação com alçadas; kanban drag-and-drop de carregamento."
+          }
+        }
+      },
+      "postgrad": {
+        "type": "Pós-graduação",
+        "title": "Engenharia de IA",
+        "org": "UNIPDS",
+        "period": "2026 – 2027 (em andamento)",
+        "branches": {
+          "whatsapp": {
+            "title": "Automação de IA que responde no WhatsApp"
+          },
+          "langgraph": {
+            "title": "Projetos com LangChain e LangGraph"
+          },
+          "rag": {
+            "title": "My Personal RAG"
+          },
+          "medical": {
+            "title": "Medical Appointment"
+          },
+          "mcp": {
+            "title": "My MCP"
+          },
+          "localLlm": {
+            "title": "API de LLM local"
+          }
+        }
+      },
+      "kpit": {
+        "type": "Tempo integral · Remoto",
+        "title": "Software Engineer II (Frontend)",
+        "org": "KPIT",
+        "period": "abr 2026 – atual",
+        "branches": {
+          "ai": {
+            "title": "Frontend com IA",
+            "detail": "APIs de IA, serviços Python, agentes LangGraph."
+          },
+          "perf": {
+            "title": "Performance de renderização",
+            "detail": "Memoização e arquitetura de componentes.",
+            "metric": "56 → 16 ms"
+          },
+          "designSystem": {
+            "title": "Biblioteca de componentes da empresa",
+            "detail": "Lib única com Base UI, React e Storybook."
+          },
+          "refactor": {
+            "title": "Refatoração de 1.600 linhas",
+            "detail": "3 hooks, núcleo de ~300 linhas, 2 compound."
+          },
+          "boilerplate": {
+            "title": "Boilerplate frontend corporativo",
+            "detail": "Vite, TanStack Query, Zustand, Vitest, Playwright."
+          }
+        }
+      }
+    }
+  },
   "Header": {
     "about": "Sobre",
     "projects": "Projetos",
