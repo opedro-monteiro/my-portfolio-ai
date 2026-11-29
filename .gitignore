@@ -42,3 +42,6 @@ next-env.d.ts
 
 # raw screenshots with customer data (never publish)
 /assets-private
+
+# local database secret
+/postgres-password.txt
