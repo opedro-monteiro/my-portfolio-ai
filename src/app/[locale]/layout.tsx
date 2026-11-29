@@ -6,6 +6,7 @@ import * as rootParams from "next/root-params";
 import { routing } from "@/i18n/routing";
 import { ChatProvider } from "@/components/ai-chat/ChatProvider";
 import { INTRO_SCRIPT } from "@/components/intro/intro-seen";
+import { SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,6 +19,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "My AI Portfolio",
   description: "This is my AI portfolio created to show my projects",
 };
