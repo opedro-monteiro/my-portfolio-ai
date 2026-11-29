@@ -15,7 +15,7 @@ gsap.registerPlugin(useGSAP);
 const NAV = ["about", "projects", "experience", "skills", "contact"] as const;
 const LOCALE_LABEL: Record<string, string> = { en: "EN", "pt-br": "PT" };
 const GITHUB_URL = "https://github.com/opedro-monteiro";
-const RESUME_URL = "/Profile.pdf";
+const RESUME_URL = "/AI-Applied-resume.pdf";
 
 const FOCUS =
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
