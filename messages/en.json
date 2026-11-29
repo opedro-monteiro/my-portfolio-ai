@@ -474,7 +474,10 @@
   },
   "Loader": {
     "loading": "Loading portfolio",
-    "status": "Loading portfolio"
+    "prompt": "Implement the site",
+    "spawning": "Spawning agents",
+    "implementing": "Agents implementing",
+    "skip": "Skip intro"
   },
   "Announcement": {
     "label": "Announcement",
