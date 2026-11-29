@@ -49,6 +49,7 @@ export function createChatTools({ locale }: ChatContext) {
           summary: output.summary,
           role: output.role,
           stack: output.stack.map((s) => s.name),
+          images: output.shots.filter((s) => s.caption).map((s) => `${s.alt}: ${s.caption}`),
           live: output.deployUrl,
           code: output.repoUrl,
         }),

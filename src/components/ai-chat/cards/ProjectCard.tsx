@@ -22,11 +22,16 @@ export function ProjectCard({ data }: { data: ProjectCardData }) {
               alt={shot.alt}
               fill
               sizes="(min-width: 640px) 560px, 92vw"
-              className="chat-in object-cover object-top"
+              className={`chat-in ${shot.caption ? "object-contain" : "object-cover object-top"}`}
             />
           </div>
+          {shot.caption && (
+            <p key={shot.src} className="chat-in px-1 pt-2 text-[12.5px] leading-[1.5] text-pretty text-muted-foreground">
+              {shot.caption}
+            </p>
+          )}
           {data.shots.length > 1 && (
-            <ul className="mt-2 grid grid-cols-4 gap-1.5">
+            <ul className="mt-2 grid grid-cols-6 gap-1.5">
               {data.shots.map((s, i) => (
                 <li key={s.src}>
                   <button

@@ -3,6 +3,7 @@ import ptBr from "../../../messages/pt-br.json";
 import { PROJECTS } from "@/components/projects/project-data";
 import { MILESTONES } from "@/components/experience/experience-data";
 import { DOMAINS, SOURCES, orderedSources, type Domain } from "@/components/skills/skills-data";
+import { getProjectMedia } from "@/lib/content/project-notes";
 import type { ChatLocale, ChatProjectId } from "./chat-limits";
 
 /*
@@ -69,16 +70,20 @@ export type ProjectCardData = {
   summary: string;
   role: string;
   stack: { name: string; icon?: ChatIcon }[];
-  shots: { src: string; alt: string }[];
+  /** curated media from the project note first, then the portfolio screenshots */
+  shots: { src: string; alt: string; caption?: string }[];
   deployUrl?: string;
   repoUrl?: string;
 };
 
-export function getProjectCard(id: ChatProjectId, locale: ChatLocale): ProjectCardData {
+const MAX_SHOTS = 6;
+
+export async function getProjectCard(id: ChatProjectId, locale: ChatLocale): Promise<ProjectCardData> {
   const t = MESSAGES[locale].Projects;
   const item = t.items[id];
   const project = PROJECTS.find((p) => p.id === id)!;
   const shots = t.shots as Record<string, string>;
+  const media = await getProjectMedia(id);
 
   return {
     id,
@@ -87,7 +92,10 @@ export function getProjectCard(id: ChatProjectId, locale: ChatLocale): ProjectCa
     summary: item.context,
     role: item.role,
     stack: project.stack.map((s) => ({ name: s.name, icon: iconFor(s.name) })),
-    shots: project.shots.slice(0, 4).map((s) => ({ src: s.src, alt: shots[s.key] ?? item.name })),
+    shots: [
+      ...media.map((m) => ({ src: m.src, alt: m.alt, caption: m.caption })),
+      ...project.shots.map((s) => ({ src: s.src, alt: shots[s.key] ?? item.name })),
+    ].slice(0, MAX_SHOTS),
     deployUrl: project.deployUrl,
     repoUrl: project.repoUrl,
   };

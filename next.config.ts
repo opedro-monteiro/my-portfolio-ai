@@ -12,6 +12,10 @@ const SECURITY_HEADERS = [
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  // The chat reads project notes (media) from disk at runtime
+  outputFileTracingIncludes: {
+    "/api/chat": ["./content/projects/**/*.md"],
+  },
   async headers() {
     return [{ source: "/:path*", headers: SECURITY_HEADERS }];
   },
