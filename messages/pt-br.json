@@ -93,6 +93,85 @@
       }
     }
   },
+  "Projects": {
+    "eyebrow": "04 / Projetos selecionados",
+    "title": "Trabalho que posso mostrar.",
+    "scrollHint": "Continue rolando",
+    "progress": "Projeto {current} de {total}",
+    "contextLabel": "Contexto",
+    "roleLabel": "Papel",
+    "approachLabel": "Abordagem",
+    "stackLabel": "Stack",
+    "gallery": "Telas do projeto",
+    "openDemo": "Abrir demo ao vivo",
+    "openNewTab": "Abrir em nova aba",
+    "close": "Fechar",
+    "demoTitle": "Demo ao vivo do {name}",
+    "askAi": "Perguntar à IA sobre isso",
+    "askAiSoon": "Em breve",
+    "placeholder": "Visuais em breve",
+    "shots": {
+      "landing": "Landing page do SmartVidros com prévia do painel",
+      "login": "Tela de login do SmartVidros",
+      "dashboard": "Painel gerencial do SmartVidros com indicadores de vendas",
+      "quote": "Formulário guiado de orçamento de porta de vidro no SmartVidros",
+      "quotes": "Histórico de orçamentos do SmartVidros",
+      "products": "Catálogo de produtos do SmartVidros com busca e paginação",
+      "sales": "Histórico de vendas do SmartVidros com totais de faturamento e lucro",
+      "lxLogin": "Tela de login do Lion X Pro",
+      "lxDashboard": "Dashboard do Lion X Pro com visão geral dos projetos",
+      "lxEmptyDashboard": "Dashboard do Lion X Pro sem projetos",
+      "lxProjectManager": "Gerenciador de projetos do Lion X Pro",
+      "lxEnterprise": "Visão de empresa do Lion X Pro",
+      "lxRender3d": "Visualizador 3D do modelo de edificação do Lion X Pro",
+      "lxAi": "Análise de desempenho energético com IA no Lion X Pro",
+      "lxMetadata": "Diagrama da automação que lê metadados de modelos 3D",
+      "lxInfra": "Diagrama de infraestrutura do Lion X Pro",
+      "lxBackFolders": "Organização de pastas do back-end do Lion X Pro",
+      "lxFrontFolders": "Organização de pastas do front-end do Lion X Pro",
+      "ragHome": "Tela inicial do Profile RAG perguntando o que você quer saber sobre o Pedro",
+      "ragChat": "Chat do Profile RAG respondendo quem é Pedro Monteiro, com a etapa de busca no perfil",
+      "ragGithub": "Chat do Profile RAG lendo o perfil do GitHub por uma chamada de ferramenta",
+      "ragTools": "Página de ferramentas do Profile RAG com as funções que o agente pode chamar",
+      "ragDashboard": "Dashboard de uso do Profile RAG com tokens por dia, por modelo e chamadas de ferramentas",
+      "igLanding": "Landing page do imgringo.dev com prévia do fluxo de lição e o mascote Byte",
+      "igOnboarding": "Onboarding do imgringo.dev com o Byte se apresentando",
+      "igPath": "Trilha de aprendizado do imgringo.dev com níveis do A2 ao C1 e o primeiro módulo liberado",
+      "igLesson": "Exercício de completar a fala de uma call de trabalho no imgringo.dev",
+      "igFeedback": "Feedback de resposta certa no imgringo.dev com a explicação em português"
+    },
+    "items": {
+      "smartvidros": {
+        "name": "SmartVidros",
+        "kind": "SaaS multi-tenant · Indústria de vidros",
+        "context": "Eu tinha vendido um software desktop de orçamentos para uma vidraçaria e vi que precisava ir além. Então construí um SaaS multi-tenant que automatiza orçamentos e vai mais longe: controle de estoque, PDF de orçamento, recálculo de preços e edição.",
+        "role": "Construído de ponta a ponta por mim, da primeira venda à produção.",
+        "approach": "Arquitetura multi-tenant sobre Prisma e PostgreSQL, com CI/CD publicando na Vercel. Fluxo guiado de orçamento (produto, resumo, finalização) e painel gerencial."
+      },
+      "lionx": {
+        "name": "Lion X Pro",
+        "kind": "Plataforma BIM + BEM · CNPq",
+        "context": "Plataforma de pesquisa que integra Modelagem da Informação da Construção (BIM) e Modelagem Energética de Edificações (BEM) para soluções arquitetônicas.",
+        "role": "Technical Lead: levantamento de requisitos e arquitetura do backend.",
+        "approach": "APIs NestJS para processamento de arquivos 3D e análise energética, modelagem de dados em MongoDB e IA para insights de desempenho energético em tempo real."
+      },
+      "rag": {
+        "name": "My RAG Profile",
+        "kind": "IA aplicada · Projeto pessoal",
+        "context": "Experiência de perfil com IA que responde perguntas sobre meu trabalho usando uma base de conhecimento com recuperação (RAG).",
+        "role": "Projetado e construído por mim.",
+        "approach": "Geração aumentada por recuperação sobre os dados do meu próprio perfil. O chat chega a esta página em breve."
+      },
+      "imgringo": {
+        "name": "imgringo.dev",
+        "kind": "PWA gamificado · Inglês para o trabalho",
+        "context": "Dev brasileiro precisa de inglês para momentos reais de trabalho: daily, Slack, code review e entrevista. Construí um PWA gamificado, mobile-first, que ensina esse inglês em lições de 4 minutos.",
+        "role": "Projetado e construído por mim, da definição do produto à produção. Hoje em beta aberto.",
+        "approach": "Next.js App Router com Prisma e PostgreSQL, Better Auth com modo convidado e PWA instalável. Trilha por nível, streak, XP, vidas e feedback imediato, com identidade própria e o mascote Byte."
+      }
+    },
+    "viewCode": "Ver no GitHub"
+  },
   "Header": {
     "about": "Sobre",
     "projects": "Projetos",

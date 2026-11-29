@@ -5,6 +5,7 @@ import { Header } from "@/components/header/Header";
 import { Hero } from "@/components/hero/Hero";
 import { IntroLoader } from "@/components/intro/IntroLoader";
 import { IntroProvider } from "@/components/intro/IntroProvider";
+import { Projects } from "@/components/projects/Projects";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 
 export default function HomePage() {
@@ -20,6 +21,7 @@ export default function HomePage() {
             <Hero />
             <About />
             <Beyond />
+            <Projects />
           </main>
         </div>
       </div>

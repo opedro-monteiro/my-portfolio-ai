@@ -93,6 +93,85 @@
       }
     }
   },
+  "Projects": {
+    "eyebrow": "04 / Selected Projects",
+    "title": "Work I can point to.",
+    "scrollHint": "Keep scrolling",
+    "progress": "Project {current} of {total}",
+    "contextLabel": "Context",
+    "roleLabel": "Role",
+    "approachLabel": "Approach",
+    "stackLabel": "Stack",
+    "gallery": "Project screens",
+    "openDemo": "Open live demo",
+    "openNewTab": "Open in new tab",
+    "close": "Close",
+    "demoTitle": "{name} live demo",
+    "askAi": "Ask AI about this",
+    "askAiSoon": "Soon",
+    "placeholder": "Visuals coming soon",
+    "shots": {
+      "landing": "SmartVidros landing page with the product dashboard preview",
+      "login": "SmartVidros sign-in screen",
+      "dashboard": "SmartVidros management dashboard with sales KPIs",
+      "quote": "SmartVidros guided quote form for a glass door",
+      "quotes": "SmartVidros quote history list",
+      "products": "SmartVidros product catalog with search and pagination",
+      "sales": "SmartVidros sales history with revenue and profit totals",
+      "lxLogin": "Lion X Pro sign-in page",
+      "lxDashboard": "Lion X Pro dashboard with project overview",
+      "lxEmptyDashboard": "Lion X Pro dashboard empty state",
+      "lxProjectManager": "Lion X Pro project manager",
+      "lxEnterprise": "Lion X Pro enterprise view",
+      "lxRender3d": "Lion X Pro 3D building model viewer",
+      "lxAi": "Lion X Pro AI energy performance analysis",
+      "lxMetadata": "Diagram of the automation that reads 3D model metadata",
+      "lxInfra": "Lion X Pro infrastructure diagram",
+      "lxBackFolders": "Lion X Pro back-end folder organization",
+      "lxFrontFolders": "Lion X Pro front-end folder organization",
+      "ragHome": "Profile RAG home screen asking what you would like to know about Pedro",
+      "ragChat": "Profile RAG chat answering who Pedro Monteiro is, with the profile search step",
+      "ragGithub": "Profile RAG chat reading the GitHub profile through a tool call",
+      "ragTools": "Profile RAG tools page listing the functions the agent can call",
+      "ragDashboard": "Profile RAG usage dashboard with tokens per day, per model and tool calls",
+      "igLanding": "imgringo.dev landing page with the lesson flow preview and the Byte mascot",
+      "igOnboarding": "imgringo.dev onboarding with Byte introducing itself",
+      "igPath": "imgringo.dev learning path with levels A2 to C1 and the first module unlocked",
+      "igLesson": "imgringo.dev fill-in-the-blank exercise from a work call",
+      "igFeedback": "imgringo.dev correct-answer feedback with the explanation in Portuguese"
+    },
+    "items": {
+      "smartvidros": {
+        "name": "SmartVidros",
+        "kind": "Multi-tenant SaaS · Glass industry",
+        "context": "I had sold a desktop quoting program to a glass shop and saw it needed more. So I built a multi-tenant SaaS that automates quotes and goes further: inventory control, quote PDFs, price recalculation and editing.",
+        "role": "Built end to end by me, from the first sale to production.",
+        "approach": "Multi-tenant architecture on Prisma and PostgreSQL, with CI/CD deploying to Vercel. A guided quote flow (product, summary, finalize) plus a management dashboard."
+      },
+      "lionx": {
+        "name": "Lion X Pro",
+        "kind": "BIM + BEM platform · CNPq",
+        "context": "Research platform integrating Building Information Modeling and Building Energy Modeling for architectural solutions.",
+        "role": "Technical Lead: requirements gathering and backend architecture.",
+        "approach": "NestJS APIs for 3D file processing and energy analysis, MongoDB data modeling, and AI for real-time energy performance insights."
+      },
+      "rag": {
+        "name": "My RAG Profile",
+        "kind": "Applied AI · Personal project",
+        "context": "An AI-powered profile experience that answers questions about my work using a retrieval-augmented knowledge base.",
+        "role": "Designed and built by me.",
+        "approach": "Retrieval-augmented generation over my own profile data. The chat is coming to this page."
+      },
+      "imgringo": {
+        "name": "imgringo.dev",
+        "kind": "Gamified PWA · Workplace English",
+        "context": "Brazilian developers need English for real work moments: dailies, Slack, code review and interviews. I built a gamified, mobile-first PWA that teaches that English in 4-minute lessons.",
+        "role": "Designed and built by me, from product definition to production. Currently in open beta.",
+        "approach": "Next.js App Router with Prisma and PostgreSQL, Better Auth with guest mode, and an installable PWA. Learning path by level, streak, XP, hearts and immediate feedback, with an original identity and the Byte mascot."
+      }
+    },
+    "viewCode": "View on GitHub"
+  },
   "Header": {
     "about": "About",
     "projects": "Projects",
