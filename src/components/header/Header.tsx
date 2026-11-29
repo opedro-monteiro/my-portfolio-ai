@@ -3,6 +3,7 @@
 import { useRef, useState, type ComponentProps } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
+import { OpenChatButton } from "@/components/ai-chat/OpenChatButton";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -227,16 +228,14 @@ export function Header() {
           </a>
         </li>
         <li data-header="util">
-          <SectionLink
-            id="contact"
-            onHome={onHome}
+          <OpenChatButton
             className={`group inline-flex items-center gap-2 rounded-[8px] bg-primary px-3.5 py-2 text-[13px] font-bold leading-none text-primary-foreground transition hover:brightness-110 ${FOCUS}`}
           >
             {t("cta")}
             <span className="transition-transform duration-200 group-hover:translate-x-0.5">
               <ArrowRightIcon />
             </span>
-          </SectionLink>
+          </OpenChatButton>
         </li>
       </ul>
 
@@ -301,15 +300,13 @@ export function Header() {
             data-header="mobile-item"
             className="flex flex-wrap items-center gap-x-5 gap-y-3 pt-5"
           >
-            <SectionLink
-              id="contact"
-              onHome={onHome}
+            <OpenChatButton
               onClick={closeMenu}
               className="inline-flex items-center gap-2 rounded-[8px] bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground"
             >
               {t("cta")}
               <ArrowRightIcon />
-            </SectionLink>
+            </OpenChatButton>
             <a
               href={GITHUB_URL}
               target="_blank"

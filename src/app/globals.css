@@ -108,3 +108,58 @@ body {
     transform: translateX(100%);
   }
 }
+
+/* AI chat: messages rise in, the typing dots pulse, a caret follows the stream */
+@media (prefers-reduced-motion: no-preference) {
+  .chat-in {
+    animation: chat-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .chat-dot {
+    animation: chat-dot 1s ease-in-out infinite;
+  }
+  .chat-caret {
+    animation: chat-caret 0.9s steps(2, start) infinite;
+  }
+  .chat-shimmer {
+    animation: chat-shimmer 1.4s ease-in-out infinite;
+  }
+}
+
+.chat-shimmer {
+  background: color-mix(in oklab, var(--color-foreground) 8%, transparent);
+}
+
+@keyframes chat-shimmer {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.chat-caret {
+  display: inline-block;
+  width: 0.5ch;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -0.15em;
+  background: var(--color-primary);
+}
+
+@keyframes chat-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes chat-dot {
+  50% {
+    opacity: 0.25;
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes chat-caret {
+  to {
+    visibility: hidden;
+  }
+}

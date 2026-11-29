@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { OpenChatButton } from "@/components/ai-chat/OpenChatButton";
 
 export function AnnouncementBar() {
   const t = useTranslations("Announcement");
@@ -12,8 +13,7 @@ export function AnnouncementBar() {
         <span className="inline-flex shrink-0 items-center rounded-[4px] border border-primary/40 px-1.5 py-1 font-mono text-[9px] font-medium uppercase leading-none tracking-[0.1em] text-primary-text">
           {t("tag")}
         </span>
-        <a
-          href="#ask-ai"
+        <OpenChatButton
           className="group inline-flex min-w-0 items-center gap-1.5 font-medium tracking-tight underline-offset-4 transition hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           <span className="truncate leading-[1.4]">{t("text")}</span>
@@ -29,7 +29,7 @@ export function AnnouncementBar() {
           >
             <path d="M5 12h14M13 6l6 6-6 6" />
           </svg>
-        </a>
+        </OpenChatButton>
       </div>
     </aside>
   );

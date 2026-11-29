@@ -4,6 +4,7 @@ import "../globals.css";
 import { NextIntlClientProvider } from "next-intl";
 import * as rootParams from "next/root-params";
 import { routing } from "@/i18n/routing";
+import { ChatProvider } from "@/components/ai-chat/ChatProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -44,7 +45,9 @@ export default async function RootLayout({ children }: Readonly<Props>) {
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body className="min-h-full flex flex-col">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <ChatProvider>{children}</ChatProvider>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

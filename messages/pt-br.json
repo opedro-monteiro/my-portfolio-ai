@@ -107,8 +107,7 @@
     "openNewTab": "Abrir em nova aba",
     "close": "Fechar",
     "demoTitle": "Demo ao vivo do {name}",
-    "askAi": "Perguntar à IA sobre isso",
-    "askAiSoon": "Em breve",
+    "askAi": "Falar desse projeto com IA",
     "placeholder": "Visuais em breve",
     "shots": {
       "landing": "Landing page do SmartVidros com prévia do painel",
@@ -160,7 +159,7 @@
         "kind": "IA aplicada · Projeto pessoal",
         "context": "Experiência de perfil com IA que responde perguntas sobre meu trabalho usando uma base de conhecimento com recuperação (RAG).",
         "role": "Projetado e construído por mim.",
-        "approach": "Geração aumentada por recuperação sobre os dados do meu próprio perfil. O chat chega a esta página em breve."
+        "approach": "Geração aumentada por recuperação sobre os dados do meu próprio perfil. Uma versão dele responde neste portfolio: clique em Falar com a IA."
       },
       "imgringo": {
         "name": "imgringo.dev",
@@ -481,5 +480,55 @@
     "label": "Aviso",
     "tag": "Novo",
     "text": "Pergunte à minha IA sobre o meu trabalho."
+  },
+  "Chat": {
+    "title": "Assistente do Pedro",
+    "badge": "IA · RAG",
+    "subtitle": "Responde com base no currículo, no LinkedIn e nos projetos do Pedro.",
+    "close": "Fechar chat",
+    "reset": "Nova conversa",
+    "contextLabel": "Sobre",
+    "clearContext": "Conversar sobre tudo",
+    "greeting": "Oi! Pergunte sobre a experiência, as skills ou os projetos do Pedro.",
+    "greetingProject": "Pergunte o que quiser sobre o {name}.",
+    "suggestionsLabel": "Sugestões",
+    "general": {
+      "s1": "Quem é o Pedro?",
+      "s2": "Com o que ele trabalha hoje?",
+      "s3": "Que experiência ele tem com IA?",
+      "s4": "Como trabalhar com o Pedro?"
+    },
+    "project": {
+      "s1": "O que o Pedro fez no {name}?",
+      "s2": "Qual a stack do {name} e por quê?",
+      "s3": "Qual foi o maior desafio do {name}?"
+    },
+    "placeholder": "Escreva sua pergunta…",
+    "inputLabel": "Sua pergunta",
+    "send": "Enviar",
+    "stop": "Parar resposta",
+    "searching": "Consultando o perfil do Pedro…",
+    "searched": "Perfil consultado",
+    "thinking": "Pensando…",
+    "you": "Você",
+    "assistant": "Assistente",
+    "rateLimit": "Muitas perguntas seguidas. Espere um minuto e tente de novo.",
+    "error": "Não consegui responder agora.",
+    "retry": "Tentar de novo",
+    "disclaimer": "Respostas geradas por IA e podem conter erros. Para algo importante, use o formulário de contato.",
+    "hint": "Enter envia · Shift + Enter quebra a linha",
+    "cards": {
+      "live": "Ver ao vivo",
+      "code": "Ver código",
+      "stack": "Stack",
+      "usedIn": "Usado em",
+      "now": "Atual",
+      "form": "Ir para o formulário",
+      "resume": "Baixar currículo",
+      "loading": "Montando o card…",
+      "failed": "Não consegui montar esse card.",
+      "screenshot": "Ver imagem {n}",
+      "role": "Papel"
+    }
   }
 }

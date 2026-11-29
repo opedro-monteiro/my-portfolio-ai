@@ -107,8 +107,7 @@
     "openNewTab": "Open in new tab",
     "close": "Close",
     "demoTitle": "{name} live demo",
-    "askAi": "Ask AI about this",
-    "askAiSoon": "Soon",
+    "askAi": "Ask AI about this project",
     "placeholder": "Visuals coming soon",
     "shots": {
       "landing": "SmartVidros landing page with the product dashboard preview",
@@ -160,7 +159,7 @@
         "kind": "Applied AI · Personal project",
         "context": "An AI-powered profile experience that answers questions about my work using a retrieval-augmented knowledge base.",
         "role": "Designed and built by me.",
-        "approach": "Retrieval-augmented generation over my own profile data. The chat is coming to this page."
+        "approach": "Retrieval-augmented generation over my own profile data. A version of it answers on this portfolio: click Talk to my AI."
       },
       "imgringo": {
         "name": "imgringo.dev",
@@ -481,5 +480,55 @@
     "label": "Announcement",
     "tag": "New",
     "text": "Ask my AI anything about my work."
+  },
+  "Chat": {
+    "title": "Pedro's assistant",
+    "badge": "AI · RAG",
+    "subtitle": "Answers from Pedro's resume, LinkedIn profile and projects.",
+    "close": "Close chat",
+    "reset": "New conversation",
+    "contextLabel": "About",
+    "clearContext": "Talk about everything",
+    "greeting": "Hi! Ask about Pedro's experience, skills or projects.",
+    "greetingProject": "Ask anything about {name}.",
+    "suggestionsLabel": "Suggestions",
+    "general": {
+      "s1": "Who is Pedro?",
+      "s2": "What does he work on today?",
+      "s3": "What AI experience does he have?",
+      "s4": "How can I work with Pedro?"
+    },
+    "project": {
+      "s1": "What did Pedro build in {name}?",
+      "s2": "What is the {name} stack, and why?",
+      "s3": "What was the hardest part of {name}?"
+    },
+    "placeholder": "Type your question…",
+    "inputLabel": "Your question",
+    "send": "Send",
+    "stop": "Stop answer",
+    "searching": "Searching Pedro's profile…",
+    "searched": "Profile searched",
+    "thinking": "Thinking…",
+    "you": "You",
+    "assistant": "Assistant",
+    "rateLimit": "Too many questions in a row. Wait a minute and try again.",
+    "error": "I couldn't answer right now.",
+    "retry": "Try again",
+    "disclaimer": "Answers are AI generated and may contain mistakes. For anything important, use the contact form.",
+    "hint": "Enter sends · Shift + Enter adds a line",
+    "cards": {
+      "live": "View live",
+      "code": "View code",
+      "stack": "Stack",
+      "usedIn": "Used in",
+      "now": "Now",
+      "form": "Go to the form",
+      "resume": "Download resume",
+      "loading": "Building the card…",
+      "failed": "I couldn't build this card.",
+      "screenshot": "Show image {n}",
+      "role": "Role"
+    }
   }
 }

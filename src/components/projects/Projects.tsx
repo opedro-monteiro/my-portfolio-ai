@@ -6,6 +6,7 @@ import { useTranslations } from "next-intl";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import { OpenChatButton } from "@/components/ai-chat/OpenChatButton";
 import { PROJECTS, type Project } from "./project-data";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -164,19 +165,13 @@ function ProjectCard({
                   <ArrowUpRightIcon />
                 </a>
               )}
-              {/* AI chat is wired up later; kept visible as a disabled affordance */}
-              <button
-                type="button"
-                disabled
-                aria-disabled
-                className={`${BUTTON} border border-foreground/20 opacity-60 disabled:cursor-not-allowed`}
+              <OpenChatButton
+                projectId={project.id}
+                className={`${BUTTON} border border-foreground/20 hover:border-foreground/40 hover:bg-secondary`}
               >
                 <SparklesIcon />
                 {t("askAi")}
-                <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground">
-                  {t("askAiSoon")}
-                </span>
-              </button>
+              </OpenChatButton>
             </div>
           </div>
         </div>

@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { OpenChatButton } from "@/components/ai-chat/OpenChatButton";
 import gsap from "gsap";
 import { SplitText } from "gsap/SplitText";
 import { useGSAP } from "@gsap/react";
@@ -242,14 +243,13 @@ export function Hero() {
         </div>
 
         <div className="mt-10 flex flex-wrap items-center gap-3 md:mt-[3.6svh]">
-          <a
+          <OpenChatButton
             data-hero="cta"
-            href="#ask-ai"
             className={`${BUTTON} group bg-primary font-bold text-primary-foreground hover:brightness-110`}
           >
             {t("ctaAskAi")}
             <ArrowUpRightIcon />
-          </a>
+          </OpenChatButton>
           <a
             data-hero="cta"
             href="#projects"
