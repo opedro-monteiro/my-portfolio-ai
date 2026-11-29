@@ -280,18 +280,30 @@ export function Hero() {
                 <dt className="mt-2.5 font-mono text-[11px] md:mt-[1.2svh] font-medium uppercase leading-[1.35] tracking-[0.12em] text-muted-foreground">
                   {t(`stack.${item.key}.label`)}
                 </dt>
-                <dd className="flex size-10 items-center justify-center md:size-[min(2.5rem,4.2svh)]">
-                  {item.icon ? (
-                    <Image
-                      src={item.icon}
-                      alt={name}
-                      width={36}
-                      height={36}
-                      className={`size-9 object-contain md:size-[min(2.25rem,3.8svh)] ${"className" in item ? item.className : ""}`}
-                    />
-                  ) : (
-                    <SparklesIcon label={name} />
-                  )}
+                <dd
+                  tabIndex={0}
+                  className={`group/tip relative flex size-10 cursor-default items-center justify-center rounded-md md:size-[min(2.5rem,4.2svh)] ${FOCUS}`}
+                >
+                  <span
+                    aria-hidden
+                    role="tooltip"
+                    className="pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 -translate-x-1/2 translate-y-1 whitespace-nowrap rounded-md border border-border bg-foreground px-2.5 py-1.5 font-mono text-[11px] font-medium leading-none tracking-[0.04em] text-background opacity-0 shadow-lg transition-[opacity,transform] duration-200 ease-out group-hover/tip:translate-y-0 group-hover/tip:opacity-100 group-focus-visible/tip:translate-y-0 group-focus-visible/tip:opacity-100"
+                  >
+                    {name}
+                  </span>
+                  <span className="flex items-center justify-center transition-transform duration-300 ease-[cubic-bezier(.22,1,.36,1)] group-hover/tip:scale-125 group-focus-visible/tip:scale-125 motion-reduce:transition-none motion-reduce:group-hover/tip:scale-100">
+                    {item.icon ? (
+                      <Image
+                        src={item.icon}
+                        alt={name}
+                        width={36}
+                        height={36}
+                        className={`size-9 object-contain md:size-[min(2.25rem,3.8svh)] ${"className" in item ? item.className : ""}`}
+                      />
+                    ) : (
+                      <SparklesIcon label={name} />
+                    )}
+                  </span>
                 </dd>
               </div>
             );
