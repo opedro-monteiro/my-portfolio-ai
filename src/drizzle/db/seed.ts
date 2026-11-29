@@ -1,10 +1,12 @@
-import { readFile } from "node:fs/promises";
+import { access, readFile } from "node:fs/promises";
+import path from "node:path";
 import { embedMany } from "ai";
 import { config } from "dotenv";
 import { like } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { extractText, getDocumentProxy } from "unpdf";
 import { embeddingModel } from "../../lib/ai/open-router";
+import { loadProjectNotes, type ProjectNote } from "../../lib/content/project-notes";
 import { resourcesTable } from "./schema/resources";
 import { embeddings } from "./schema/embeddings";
 
@@ -57,7 +59,19 @@ function splitIntoChunks(text: string): string[] {
   return chunks;
 }
 
-async function loadDocuments() {
+const FACT_LABELS = {
+  kind: "Tipo",
+  status: "Status",
+  period: "Período",
+  role: "Papel do Pedro",
+  team: "Equipe",
+  url: "Site",
+  repo: "Código",
+} as const;
+
+type SeedDocument = { header: string; content: string; chunks: string[] };
+
+async function loadPdfDocuments(): Promise<SeedDocument[]> {
   return Promise.all(
     SOURCES.map(async ({ label, path }) => {
       const header = `Source: ${label}`;
@@ -71,6 +85,62 @@ async function loadDocuments() {
       };
     }),
   );
+}
+
+// A media entry whose file is missing would show a broken image in the chat
+async function existingMedia(note: ProjectNote) {
+  const checked = await Promise.all(
+    note.media.map(async item => {
+      try {
+        await access(path.join("public", item.src));
+        return item;
+      } catch {
+        console.warn(`  ! ${note.project}: ${item.src} not found in public/, skipped`);
+        return null;
+      }
+    }),
+  );
+
+  return checked.filter(item => item !== null);
+}
+
+async function noteToDocument(note: ProjectNote): Promise<SeedDocument> {
+  const header = `Source: Project notes · ${note.name}`;
+
+  const facts = Object.entries(FACT_LABELS)
+    .map(([key, label]) => {
+      const value = note[key as keyof typeof FACT_LABELS];
+      return value ? `${label}: ${value}` : null;
+    })
+    .filter(Boolean);
+
+  if (note.stack.length) facts.push(`Stack: ${note.stack.join(", ")}`);
+  if (note.confidential)
+    facts.push("Confidencial: não cite o cliente, valores nem detalhes internos.");
+
+  // One section per chunk; long ones are split and keep their title
+  const sections = note.sections.flatMap(({ title, text }) =>
+    splitIntoChunks(text).map(chunk => `## ${title}\n${chunk}`),
+  );
+
+  // Only the caption is embedded; the file path stays in the note for the card
+  const media = (await existingMedia(note)).map(
+    item =>
+      `## ${note.name} — Imagem: ${item.alt}\n${item.caption ?? item.alt}`,
+  );
+
+  const parts = [`## ${note.name} — Ficha do projeto\n${facts.join("\n")}`, ...sections, ...media];
+
+  return {
+    header,
+    content: `${header}\n${parts.join("\n\n")}`,
+    chunks: parts.map(part => `${header}\n${part}`),
+  };
+}
+
+async function loadDocuments(): Promise<SeedDocument[]> {
+  const notes = await loadProjectNotes();
+  return [...(await loadPdfDocuments()), ...(await Promise.all(notes.map(noteToDocument)))];
 }
 
 async function seed() {

@@ -1,15 +1,21 @@
 ---
 project: smartvidros
-name: SmartVidros
-kind: SaaS multi-tenant · Indústria de vidros
-status: produção  # produção | beta | pesquisa | descontinuado
-period: TODO  # ex.: 2024-03 – atual
-role: Construído de ponta a ponta por mim, da primeira venda à produção.
-team: TODO  # ex.: solo | 3 devs + 1 designer
-url: https://www.smartvidros.com.br
-repo: TODO  # vazio se for privado
-stack: [Next.js, React, TypeScript, Tailwind CSS, Node.js, Prisma ORM, PostgreSQL, Docker, GitHub Actions, Vercel, NextAuth, AbacatePay, Stripe (antes), Sentry]
+name: "SmartVidros"
+kind: "SaaS multi-tenant · Indústria de vidros"
+status: "produção"  # produção | beta | pesquisa | descontinuado
+period: "TODO"  # ex.: 2024-03 – atual
+role: "Construído de ponta a ponta por mim, da primeira venda à produção."
+team: "TODO"  # ex.: solo | 3 devs + 1 designer
+url: "https://www.smartvidros.com.br"
+repo: "TODO"  # vazio se for privado
+stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Node.js", "Prisma ORM", "PostgreSQL", "Docker", "GitHub Actions", "Vercel", "NextAuth", "AbacatePay", "Stripe (antes)", "Sentry"]
 confidential: false  # true = o chat não cita cliente, valores nem detalhes internos
+media: []
+# Imagens e diagramas (arquivos em public/). A legenda entra na busca; o arquivo aparece no card.
+# media:
+#   - src: /projects/smartvidros/diagrama.png
+#     alt: "Diagrama da arquitetura do SmartVidros"
+#     caption: "Descreva em texto o que a imagem mostra: componentes, fluxo e decisões."
 ---
 
 <!--
@@ -20,6 +26,11 @@ Como preencher:
   compreensível mesmo isolado. Mantenha cada seção curta (até ~1200 caracteres).
 - Escreva só fatos verdadeiros. O chat responde apenas com o que estiver aqui.
 - Apague seções que não se aplicam em vez de deixar TODO.
+- Imagens e diagramas vão em `media` no frontmatter, nunca no texto. Salve o arquivo em
+  public/projects/... e escreva uma `caption` que descreva o que ele mostra: só a legenda
+  entra na busca. As imagens aparecem primeiro no card do projeto no chat.
+- Valores com ":" precisam de aspas, como já está nos campos acima.
+- Depois de editar, rode `pnpm db:seed` (ou `pnpm db:seed --dry-run` para ver os chunks).
 -->
 
 # SmartVidros

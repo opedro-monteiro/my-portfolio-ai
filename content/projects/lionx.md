@@ -1,15 +1,21 @@
 ---
 project: lionx
-name: Lion X Pro
-kind: Plataforma BIM + BEM · CNPq
-status: pesquisa  # produção | beta | pesquisa | descontinuado
-period: TODO  # ex.: 2024-03 – atual
-role: Technical Lead: levantamento de requisitos e arquitetura do backend.
-team: TODO  # ex.: solo | 3 devs + 1 designer
-url: TODO
-repo: https://github.com/opedro-monteiro/backend-lion
-stack: [Next.js, React, NestJS, TypeScript, MongoDB, Prisma ORM, Docker, AWS]
+name: "Lion X Pro"
+kind: "Plataforma BIM + BEM · CNPq"
+status: "pesquisa"  # produção | beta | pesquisa | descontinuado
+period: "TODO"  # ex.: 2024-03 – atual
+role: "Technical Lead: levantamento de requisitos e arquitetura do backend."
+team: "TODO"  # ex.: solo | 3 devs + 1 designer
+url: "TODO"
+repo: "https://github.com/opedro-monteiro/backend-lion"
+stack: ["Next.js", "React", "NestJS", "TypeScript", "MongoDB", "Prisma ORM", "Docker", "AWS"]
 confidential: false  # true = o chat não cita cliente, valores nem detalhes internos
+media: []
+# Imagens e diagramas (arquivos em public/). A legenda entra na busca; o arquivo aparece no card.
+# media:
+#   - src: /projects/lionxpro/diagrama.png
+#     alt: "Diagrama da arquitetura do Lion X Pro"
+#     caption: "Descreva em texto o que a imagem mostra: componentes, fluxo e decisões."
 ---
 
 <!--
@@ -20,6 +26,11 @@ Como preencher:
   compreensível mesmo isolado. Mantenha cada seção curta (até ~1200 caracteres).
 - Escreva só fatos verdadeiros. O chat responde apenas com o que estiver aqui.
 - Apague seções que não se aplicam em vez de deixar TODO.
+- Imagens e diagramas vão em `media` no frontmatter, nunca no texto. Salve o arquivo em
+  public/projects/... e escreva uma `caption` que descreva o que ele mostra: só a legenda
+  entra na busca. As imagens aparecem primeiro no card do projeto no chat.
+- Valores com ":" precisam de aspas, como já está nos campos acima.
+- Depois de editar, rode `pnpm db:seed` (ou `pnpm db:seed --dry-run` para ver os chunks).
 -->
 
 # Lion X Pro
