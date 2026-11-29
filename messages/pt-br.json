@@ -68,6 +68,31 @@
       }
     }
   },
+  "Beyond": {
+    "eyebrow": "03 / Além do código",
+    "title": "Não entrego telas. Entrego produtos, de ponta a ponta.",
+    "thesis": "Dos requisitos à produção, respondo pelas decisões no meio do caminho: como o problema é enquadrado, como o sistema é construído e onde a IA realmente se justifica.",
+    "stages": {
+      "problem": {
+        "label": "Problema",
+        "title": "Entender antes de construir",
+        "body": "Começo por usuários e stakeholders, não pela stack. Requisitos e regras de negócio são documentados antes da primeira linha de código.",
+        "evidence": "Freelance: SaaS multi-tenant para a indústria de vidros (precificação, orçamento, estoque). Sinka: papel decisivo na negociação técnica que fechou um contrato de integração."
+      },
+      "system": {
+        "label": "Sistema",
+        "title": "Arquitetura que continua sustentável",
+        "body": "Separação de responsabilidades, cache e testes em vez de remendos. É a estrutura que mantém o produto rápido e fácil de evoluir.",
+        "evidence": "KPIT: implementação de 1.600 linhas dividida em 3 hooks e componentes compostos, renderização de 56 ms para 16 ms. Sinka: 50% menos requisições de API com React Query."
+      },
+      "ai": {
+        "label": "IA",
+        "title": "IA só onde ela se justifica",
+        "body": "LLMs, agentes e RAG entram onde geram valor real para o usuário, numa interface que lida bem com operações assíncronas e falhas.",
+        "evidence": "KPIT: aplicações web agênticas com fluxos LangGraph e serviços Python. CNPq: insights de energia com IA numa plataforma BIM + BEM. Pós-graduação em Engenharia de IA (2026–2027)."
+      }
+    }
+  },
   "Header": {
     "about": "Sobre",
     "projects": "Projetos",

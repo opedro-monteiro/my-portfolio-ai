@@ -68,6 +68,31 @@
       }
     }
   },
+  "Beyond": {
+    "eyebrow": "03 / Beyond the Code",
+    "title": "I don't ship screens. I ship products, end to end.",
+    "thesis": "From requirements to production, I own the decisions in between: how a problem is framed, how the system is built, and where AI actually earns its place.",
+    "stages": {
+      "problem": {
+        "label": "Problem",
+        "title": "Understand before building",
+        "body": "I start with users and stakeholders, not with the stack. Requirements and business rules get documented before the first line of code.",
+        "evidence": "Freelance: multi-tenant SaaS for the glass industry (pricing, quoting, inventory). Sinka: helped win the client negotiation that led to an integration contract."
+      },
+      "system": {
+        "label": "System",
+        "title": "Architecture that stays maintainable",
+        "body": "Separation of responsibilities, caching and tests over quick fixes. Structure is what keeps a product fast and changeable.",
+        "evidence": "KPIT: a 1,600-line implementation split into 3 hooks and composed components, UI rendering from 56 ms to 16 ms. Sinka: 50% fewer API requests with React Query."
+      },
+      "ai": {
+        "label": "AI",
+        "title": "AI only where it earns its place",
+        "body": "LLMs, agents and RAG belong where they create real user value, wrapped in an interface that handles async work and failure well.",
+        "evidence": "KPIT: agentic web apps with LangGraph workflows and Python services. CNPq: AI-driven energy insights on a BIM + BEM platform. Postgraduate in AI Engineering (2026–2027)."
+      }
+    }
+  },
   "Header": {
     "about": "About",
     "projects": "Projects",
