@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import * as rootParams from "next/root-params";
 import { About } from "@/components/about/About";
 import { AnnouncementBar } from "@/components/header/AnnouncementBar";
 import { Beyond } from "@/components/beyond/Beyond";
@@ -10,6 +12,11 @@ import { IntroProvider } from "@/components/intro/IntroProvider";
 import { Projects } from "@/components/projects/Projects";
 import { Skills } from "@/components/skills/Skills";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
+import { localeAlternates } from "@/lib/site";
+
+export async function generateMetadata(): Promise<Metadata> {
+  return { alternates: localeAlternates(await rootParams.locale()) };
+}
 
 export default function HomePage() {
   return (
