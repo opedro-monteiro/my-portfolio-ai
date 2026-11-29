@@ -407,6 +407,53 @@
       "body": "System Design antes do código, TDD e DDD onde o domínio pede, evals e red teaming para validar agentes de IA, e decisões de custo de tokens entre tamanho de contexto e número de chamadas."
     }
   },
+  "Contact": {
+    "eyebrow": "07 / Contato",
+    "title": "Vamos construir algo juntos?",
+    "intro": "Freelance, vaga, troca de ideia ou só uma dúvida: me escreva pelo formulário ou por um dos canais abaixo. Respondo em até dois dias úteis.",
+    "channels": {
+      "email": "E-mail",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "formLabel": "Mensagem direta",
+    "fields": {
+      "firstName": "Nome",
+      "lastName": "Sobrenome",
+      "email": "E-mail",
+      "subject": "Assunto",
+      "message": "Mensagem"
+    },
+    "placeholders": {
+      "firstName": "Seu nome",
+      "lastName": "Seu sobrenome",
+      "email": "voce@empresa.com",
+      "message": "Conte um pouco sobre o projeto, a vaga ou a sua dúvida."
+    },
+    "subjects": {
+      "freelance": "Freelance",
+      "recruiting": "Recrutamento",
+      "network": "Network",
+      "question": "Dúvidas",
+      "suggestion": "Sugestão"
+    },
+    "errors": {
+      "required": "Campo obrigatório.",
+      "email": "Digite um e-mail válido.",
+      "subject": "Escolha um assunto.",
+      "tooShort": "Escreva pelo menos 10 caracteres.",
+      "tooLong": "Texto longo demais.",
+      "send": "Não consegui enviar agora. Tente de novo ou me escreva por e-mail."
+    },
+    "privacy": "Seus dados só são usados para eu te responder.",
+    "send": "Enviar mensagem",
+    "sending": "Enviando…",
+    "success": {
+      "title": "Mensagem enviada.",
+      "body": "Obrigado pelo contato! Ela já chegou no meu e-mail e eu respondo em breve.",
+      "again": "Enviar outra mensagem"
+    }
+  },
   "Header": {
     "about": "Sobre",
     "projects": "Projetos",

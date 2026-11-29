@@ -407,6 +407,53 @@
       "body": "System design before code, TDD and DDD where the domain calls for it, evals and red teaming to validate AI agents, and token cost decisions between context size and number of calls."
     }
   },
+  "Contact": {
+    "eyebrow": "07 / Contact",
+    "title": "Shall we build something together?",
+    "intro": "Freelance work, a role, a chat or just a question: write to me with the form or one of the channels below. I reply within two business days.",
+    "channels": {
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "formLabel": "Direct message",
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "placeholders": {
+      "firstName": "Your first name",
+      "lastName": "Your last name",
+      "email": "you@company.com",
+      "message": "Tell me a bit about the project, the role or your question."
+    },
+    "subjects": {
+      "freelance": "Freelance",
+      "recruiting": "Recruiting",
+      "network": "Network",
+      "question": "Questions",
+      "suggestion": "Suggestion"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email.",
+      "subject": "Pick a subject.",
+      "tooShort": "Write at least 10 characters.",
+      "tooLong": "This is too long.",
+      "send": "I couldn't send it right now. Try again or email me directly."
+    },
+    "privacy": "Your details are only used to reply to you.",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": {
+      "title": "Message sent.",
+      "body": "Thanks for reaching out! It's already in my inbox and I'll reply soon.",
+      "again": "Send another message"
+    }
+  },
   "Header": {
     "about": "About",
     "projects": "Projects",

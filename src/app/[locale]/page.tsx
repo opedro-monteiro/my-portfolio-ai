@@ -1,6 +1,7 @@
 import { About } from "@/components/about/About";
 import { AnnouncementBar } from "@/components/header/AnnouncementBar";
 import { Beyond } from "@/components/beyond/Beyond";
+import { Contact } from "@/components/contact/Contact";
 import { Experience } from "@/components/experience/Experience";
 import { Header } from "@/components/header/Header";
 import { Hero } from "@/components/hero/Hero";
@@ -26,6 +27,7 @@ export default function HomePage() {
             <Projects />
             <Experience />
             <Skills />
+            <Contact />
           </main>
         </div>
       </div>

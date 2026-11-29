@@ -102,3 +102,9 @@ body {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+@keyframes contact-shimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
