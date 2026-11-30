@@ -1,6 +1,6 @@
 import { embed } from "ai";
 import { cosineDistance, desc, gt, sql } from "drizzle-orm";
-import { db } from "@/drizzle";
+import { getDb } from "@/drizzle";
 import { embeddings } from "@/drizzle/db/schema/embeddings";
 import { embeddingModel } from "./open-router";
 
@@ -17,7 +17,7 @@ export async function findRelevantContent(question: string) {
 
   const similarity = sql<number>`1 - (${cosineDistance(embeddings.embedding, embedding)})`;
 
-  return db
+  return getDb()
     .select({ content: embeddings.content, similarity })
     .from(embeddings)
     .where(gt(similarity, MIN_SIMILARITY))
