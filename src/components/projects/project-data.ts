@@ -37,6 +37,11 @@ const aws = { name: "AWS", icon: "/icons/aws.svg" };
 const cloudflare = { name: "Cloudflare", icon: "/icons/cloudflare.svg" };
 const pnpm = { name: "pnpm", icon: "/icons/pnpm.svg" };
 const mongo = { name: "MongoDB", icon: "/icons/mongodb.svg" };
+const langchain = { name: "LangChain", icon: "/icons/langchain.svg" };
+const ollama = { name: "Ollama", icon: "/icons/ollama.svg" };
+const neo4j = { name: "Neo4j", icon: "/icons/neo4j.svg" };
+// Mark from simple-icons (CC0); tech-stack-icons has none
+const openrouter = { name: "OpenRouter", icon: "/icons/openrouter.svg" };
 
 const sv = (key: string): ProjectShot => ({
   key,
@@ -104,7 +109,7 @@ export const PROJECTS: readonly Project[] = [
   },
   {
     id: "rag",
-    stack: [ts, node, react, cloudflare, pnpm],
+    stack: [ts, node, react, langchain, ollama, openrouter, neo4j, cloudflare, pnpm],
     shots: [
       rag("ragHome", "home"),
       rag("ragChat", "chat"),
