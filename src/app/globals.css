@@ -173,3 +173,101 @@ body {
     visibility: hidden;
   }
 }
+
+/* Blog post body: rendered from markdown in content/blog */
+.blog-prose {
+  color: var(--fg-body);
+  font-size: 16.5px;
+  line-height: 1.7;
+}
+.blog-prose > * + * {
+  margin-top: 1.1em;
+}
+.blog-prose h2 {
+  margin-top: 2.6em;
+  color: var(--foreground);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.blog-prose h2 + * {
+  margin-top: 0.8em;
+}
+.blog-prose p,
+.blog-prose li {
+  text-wrap: pretty;
+}
+.blog-prose strong {
+  color: var(--foreground);
+  font-weight: 600;
+}
+.blog-prose ul,
+.blog-prose ol {
+  padding-left: 1.25em;
+}
+.blog-prose ul {
+  list-style: disc;
+}
+.blog-prose ol {
+  list-style: decimal;
+}
+.blog-prose li + li {
+  margin-top: 0.45em;
+}
+.blog-prose li::marker {
+  color: var(--primary-text);
+}
+.blog-prose a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-decoration-color: var(--primary);
+  text-underline-offset: 3px;
+}
+.blog-prose a:hover {
+  text-decoration-thickness: 2px;
+}
+.blog-prose a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+.blog-prose code {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--muted);
+  padding: 0.1em 0.35em;
+  color: var(--foreground);
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+}
+.blog-prose figure {
+  margin-block: 2.2em;
+}
+.blog-prose img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.blog-prose figure a {
+  display: block;
+  border-radius: 12px;
+}
+.blog-prose figcaption {
+  margin-top: 0.75em;
+  color: var(--muted-foreground);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+/* Two portrait shots side by side, e.g. folder trees */
+.blog-prose .blog-figure-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px;
+  max-width: 560px;
+  margin-inline: auto;
+}

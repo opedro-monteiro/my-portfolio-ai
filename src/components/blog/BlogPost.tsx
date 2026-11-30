@@ -2,6 +2,12 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { Post } from "./blog-data";
 import { ArrowLeftIcon, FOCUS, LABEL, StatusBadge } from "./shared";
+import { WorkflowDiagram } from "./WorkflowDiagram";
+
+/** Figures that open a post, above its body. */
+const POST_FIGURES: Partial<Record<Post["slug"], () => React.ReactNode>> = {
+  "how-i-use-ai": WorkflowDiagram,
+};
 
 function EmptyBody() {
   const t = useTranslations("Blog");
@@ -23,8 +29,9 @@ function EmptyBody() {
   );
 }
 
-export function BlogPost({ post }: { post: Post }) {
+export function BlogPost({ post, html }: { post: Post; html: string | null }) {
   const t = useTranslations("Blog");
+  const Figure = POST_FIGURES[post.slug];
 
   return (
     <article aria-labelledby="post-title">
@@ -53,7 +60,13 @@ export function BlogPost({ post }: { post: Post }) {
       </header>
 
       <div className="mx-auto w-full max-w-[760px] px-[18px] py-14 sm:px-11 md:py-20">
-        <EmptyBody />
+        {html && Figure && <Figure />}
+        {html ? (
+          // Trusted: rendered at build time from content/blog, written by Pedro
+          <div className="blog-prose" dangerouslySetInnerHTML={{ __html: html }} />
+        ) : (
+          <EmptyBody />
+        )}
       </div>
     </article>
   );

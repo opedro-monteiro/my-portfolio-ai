@@ -19,7 +19,7 @@ export type Post = {
 };
 
 export const POSTS: readonly Post[] = [
-  { slug: "how-i-use-ai", status: "draft", tags: ["AI workflow", "Agents", "Claude Code"] },
+  { slug: "how-i-use-ai", status: "published", tags: ["AI workflow", "Agents", "Claude Code"] },
   { slug: "archbim-architecture", status: "draft", tags: ["Architecture", "BIM"] },
   { slug: "personal-rag", status: "draft", tags: ["RAG", "LangChain", "Vector DB", "Local LLM"] },
 ];

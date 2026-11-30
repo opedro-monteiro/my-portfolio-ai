@@ -562,6 +562,31 @@
         "title": "Meu RAG pessoal com LangChain, banco vetorial e IA local",
         "summary": "Construindo um assistente com recuperação sobre minha própria base de conhecimento, rodando modelos localmente."
       }
+    },
+    "diagram": {
+      "caption": "O fluxo, do repositório vazio ao PR revisado",
+      "steps": {
+        "ground": {
+          "title": "Preparar o terreno",
+          "detail": "Rules, skills, MCPs, agents e stack"
+        },
+        "grill": {
+          "title": "Negócio + grill",
+          "detail": "PO, manager, design, depois grill-me"
+        },
+        "tickets": {
+          "title": "Specs em tickets",
+          "detail": "/to-spec → /to-tickets com bloqueios"
+        },
+        "orchestrate": {
+          "title": "Orquestrar",
+          "detail": "Opus orquestra, sub-agents Sonnet implementam"
+        },
+        "review": {
+          "title": "Revisar",
+          "detail": "Sub-PRs, comments no GitHub, Playwright"
+        }
+      }
     }
   }
 }

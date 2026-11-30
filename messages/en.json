@@ -562,6 +562,31 @@
         "title": "My personal RAG with LangChain, a vector database and local AI",
         "summary": "Building a retrieval-augmented assistant over my own knowledge base, running models locally."
       }
+    },
+    "diagram": {
+      "caption": "The workflow, from an empty repo to a reviewed PR",
+      "steps": {
+        "ground": {
+          "title": "Prepare the ground",
+          "detail": "Rules, skills, MCPs, agents and stack"
+        },
+        "grill": {
+          "title": "Business + grill",
+          "detail": "PO, manager, design, then grill-me"
+        },
+        "tickets": {
+          "title": "Specs to tickets",
+          "detail": "/to-spec → /to-tickets with blockers"
+        },
+        "orchestrate": {
+          "title": "Orchestrate",
+          "detail": "Opus orchestrates, Sonnet sub-agents build"
+        },
+        "review": {
+          "title": "Review",
+          "detail": "Sub-PRs, GitHub comments, Playwright"
+        }
+      }
     }
   }
 }

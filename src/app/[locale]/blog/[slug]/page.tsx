@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { BlogFrame } from "@/components/blog/BlogFrame";
 import { BlogPost } from "@/components/blog/BlogPost";
+import { getPostHtml } from "@/lib/content/blog-posts";
 import { POST_SLUGS, getPost, isPostSlug } from "@/components/blog/blog-data";
 import { localeAlternates } from "@/lib/site";
 
@@ -25,13 +26,15 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/blog/[sl
 }
 
 export default async function BlogPostPage({ params }: PageProps<"/[locale]/blog/[slug]">) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
   const post = isPostSlug(slug) ? getPost(slug) : undefined;
   if (!post) notFound();
 
+  const html = await getPostHtml(post.slug, locale);
+
   return (
     <BlogFrame>
-      <BlogPost post={post} />
+      <BlogPost post={post} html={html} />
     </BlogFrame>
   );
 }
