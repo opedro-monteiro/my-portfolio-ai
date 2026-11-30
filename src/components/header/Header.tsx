@@ -20,7 +20,7 @@ const RESUME_URL = "/AI-Applied-resume.pdf";
 
 const FOCUS =
   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
-const NAV_LINK = `inline-flex items-center rounded-[7px] px-3 py-[7px] text-[13.5px] leading-none text-muted-foreground transition-colors duration-200 hover:bg-foreground/[0.06] hover:text-foreground ${FOCUS}`;
+const NAV_LINK = `inline-flex items-center rounded-[7px] px-3 py-[7px] text-[13.5px] whitespace-nowrap lg:px-2 xl:px-3 leading-none text-muted-foreground transition-colors duration-200 hover:bg-foreground/[0.06] hover:text-foreground ${FOCUS}`;
 const UTILITY_LINK = `rounded-[6px] text-[13px] leading-none text-muted-foreground transition-colors hover:text-foreground ${FOCUS}`;
 
 /** Drawn from public/github.svg as a mask, so it takes the text colour (white on dark, black on light). */
@@ -137,7 +137,7 @@ export function Header() {
   return (
     <header
       ref={root}
-      className="sticky top-0 z-50 flex h-(--nav-height) w-full items-center gap-5 border-b border-border bg-background/90 px-[18px] backdrop-blur-md print:hidden lg:px-11"
+      className="sticky top-0 z-50 flex h-(--nav-height) w-full items-center gap-5 lg:gap-3 xl:gap-5 border-b border-border bg-background/90 px-[18px] backdrop-blur-md print:hidden lg:px-6 xl:px-11"
     >
       <SectionLink
         id="home"
@@ -180,7 +180,7 @@ export function Header() {
         </ul>
       </nav>
 
-      <ul className="ml-auto hidden items-center gap-[18px] lg:flex">
+      <ul className="ml-auto hidden items-center gap-3 lg:flex xl:gap-[18px]">
         <li data-header="util">
           <div
             role="group"
@@ -215,7 +215,8 @@ export function Header() {
             className={`${UTILITY_LINK} flex items-center gap-1.5`}
           >
             <GithubIcon />
-            {t("github")}
+            {/* Icon only until xl: the full row does not fit at 1024px */}
+            <span className="sr-only xl:not-sr-only">{t("github")}</span>
           </a>
         </li>
         <li data-header="util">
@@ -229,7 +230,7 @@ export function Header() {
         </li>
         <li data-header="util">
           <OpenChatButton
-            className={`group inline-flex items-center gap-2 rounded-[8px] bg-primary px-3.5 py-2 text-[13px] font-bold leading-none text-primary-foreground transition hover:brightness-110 ${FOCUS}`}
+            className={`group inline-flex items-center gap-2 whitespace-nowrap rounded-[8px] bg-primary px-3.5 py-2 text-[13px] font-bold leading-none text-primary-foreground transition hover:brightness-110 ${FOCUS}`}
           >
             {t("cta")}
             <span className="transition-transform duration-200 group-hover:translate-x-0.5">
