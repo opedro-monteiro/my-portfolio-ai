@@ -556,11 +556,11 @@
       },
       "archbim-architecture": {
         "title": "A arquitetura por trás do ArchBIM",
-        "summary": "As decisões técnicas e a estrutura por trás do ArchBIM."
+        "summary": "Do arquivo Revit à análise com IA: como integrei Autodesk Platform Services, NestJS, Next.js e n8n no meu TCC."
       },
       "personal-rag": {
         "title": "Meu RAG pessoal com LangChain, banco vetorial e IA local",
-        "summary": "Construindo um assistente com recuperação sobre minha própria base de conhecimento, rodando modelos localmente."
+        "summary": "Um assistente que responde sobre meu perfil: agente LangChain, índice vetorial no Neo4j, embeddings locais e Ollama no meu PC."
       }
     },
     "diagram": {

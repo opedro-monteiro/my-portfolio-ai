@@ -20,8 +20,8 @@ export type Post = {
 
 export const POSTS: readonly Post[] = [
   { slug: "how-i-use-ai", status: "published", tags: ["AI workflow", "Agents", "Claude Code"] },
-  { slug: "archbim-architecture", status: "draft", tags: ["Architecture", "BIM"] },
-  { slug: "personal-rag", status: "draft", tags: ["RAG", "LangChain", "Vector DB", "Local LLM"] },
+  { slug: "archbim-architecture", status: "published", tags: ["Architecture", "BIM", "Autodesk APS", "AI"] },
+  { slug: "personal-rag", status: "published", tags: ["RAG", "LangChain", "Neo4j", "Local LLM"] },
 ];
 
 export const isPostSlug = (value: string): value is PostSlug =>

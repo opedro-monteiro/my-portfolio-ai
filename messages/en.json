@@ -556,11 +556,11 @@
       },
       "archbim-architecture": {
         "title": "The architecture behind ArchBIM",
-        "summary": "The technical decisions and structure behind ArchBIM."
+        "summary": "From a Revit file to AI analysis: how I connected Autodesk Platform Services, NestJS, Next.js and n8n in my final project."
       },
       "personal-rag": {
         "title": "My personal RAG with LangChain, a vector database and local AI",
-        "summary": "Building a retrieval-augmented assistant over my own knowledge base, running models locally."
+        "summary": "An assistant that answers from my profile: a LangChain agent, a Neo4j vector index, local embeddings and Ollama on my own PC."
       }
     },
     "diagram": {
