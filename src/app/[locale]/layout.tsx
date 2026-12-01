@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
 import { NextIntlClientProvider } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import * as rootParams from "next/root-params";
 import { routing } from "@/i18n/routing";
 import { ChatProvider } from "@/components/ai-chat/ChatProvider";
 import { INTRO_SCRIPT } from "@/components/intro/intro-seen";
-import { SITE_URL } from "@/lib/site";
+import { OG_LOCALE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,10 +19,41 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
-  title: "My AI Portfolio",
-  description: "This is my AI portfolio created to show my projects",
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = (await rootParams.locale()) as (typeof routing.locales)[number];
+  const t = await getTranslations({ locale, namespace: "Meta" });
+  const description = t("description");
+
+  return {
+    metadataBase: new URL(SITE_URL),
+    applicationName: SITE_NAME,
+    title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
+    description,
+    authors: [{ name: "Pedro Monteiro", url: SITE_URL }],
+    creator: "Pedro Monteiro",
+    keywords: t("keywords").split(", "),
+    openGraph: {
+      type: "website",
+      siteName: SITE_NAME,
+      title: SITE_NAME,
+      description,
+      locale: OG_LOCALE[locale],
+      url: `/${locale}`,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: SITE_NAME,
+      description,
+    },
+    appleWebApp: { title: "Pedro Monteiro" },
+  };
+}
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#0b0b0b" },
+    { media: "(prefers-color-scheme: light)", color: "#fafaf9" },
+  ],
 };
 
 // Runs before first paint: stored choice, else the OS preference.

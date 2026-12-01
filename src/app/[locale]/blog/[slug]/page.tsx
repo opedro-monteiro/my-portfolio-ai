@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/blog/[sl
 
   const t = await getTranslations("Blog");
   return {
-    title: `${t(`posts.${slug}.title`)} · MonteiroDev`,
+    title: t(`posts.${slug}.title`),
     description: t(`posts.${slug}.summary`),
     alternates: localeAlternates(locale, `/blog/${slug}`),
   };
