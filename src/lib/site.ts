@@ -4,6 +4,15 @@ import { routing } from "@/i18n/routing";
 /** Production origin; relative metadata URLs resolve against it. */
 export const SITE_URL = "https://monteirodev.com";
 
+/** App name shown in the browser tab, social previews and the web manifest. */
+export const SITE_NAME = "Pedro Monteiro - Portfolio";
+
+/** Open Graph locale tag per route locale. */
+export const OG_LOCALE: Record<(typeof routing.locales)[number], string> = {
+  en: "en_US",
+  "pt-br": "pt_BR",
+};
+
 const HREFLANG: Record<(typeof routing.locales)[number], string> = {
   en: "en",
   "pt-br": "pt-BR",

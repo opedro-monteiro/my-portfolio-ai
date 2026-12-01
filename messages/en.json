@@ -1,4 +1,10 @@
 {
+  "Meta": {
+    "description": "Pedro Monteiro, Applied AI Engineer. I build complete web applications end to end, connecting frontend, backend and AI into production-ready products.",
+    "keywords": "Pedro Monteiro, portfolio, Applied AI Engineer, full stack developer, Next.js, React, TypeScript, AI, LLM, RAG",
+    "tagline": "I build complete web applications end to end, connecting frontend, backend and AI.",
+    "label": "Portfolio · Projects · Experience"
+  },
   "HomePage": {
     "title": "Hello world!"
   },
