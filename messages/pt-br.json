@@ -188,6 +188,9 @@
         "org": "PUC Goiás",
         "period": "2020 – 2025",
         "branches": {
+          "research": {
+            "title": "Iniciação Científica"
+          },
           "monitorFund": {
             "title": "Monitoria · Fundamentos da Computação"
           },

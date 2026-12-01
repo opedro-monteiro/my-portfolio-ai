@@ -26,7 +26,7 @@ export const MILESTONES: readonly Milestone[] = [
     id: "puc",
     year: "2020",
     kind: "education",
-    branches: [{ id: "monitorFund" }, { id: "monitorLab" }],
+    branches: [{ id: "research" }, { id: "monitorFund" }, { id: "monitorLab" }],
   },
   {
     id: "efg",
