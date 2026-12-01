@@ -44,8 +44,8 @@
   "About": {
     "eyebrow": "02 / Sobre",
     "title": "Do freelance para pequenos negócios a aplicações de IA agêntica.",
-    "bio1": "Sou engenheiro de software em Goiânia. Desde 2022 entrego sistemas de ponta a ponta como freelancer: catálogos com pagamento online, sistemas de gestão e automações com LLM que tiram trabalho manual da operação de pequenos negócios.",
-    "bio2": "Depois vieram o backend de uma plataforma de pesquisa financiada pelo CNPq, APIs e apps mobile na Memora e uma integração com IA entre SAP e TMS na Sinka. Hoje, na KPIT, cuido da arquitetura frontend de uma aplicação de IA agêntica, com interfaces de streaming para fluxos LangGraph.",
+    "bio1": "Sou engenheiro de software em Goiânia. Construo sistemas desde 2020, quando entrei na faculdade. Meu primeiro trabalho como freelancer foi um software desktop para vidraçarias; depois vieram automações, sistemas de gestão completos, cardápios digitais e apps mobile em React Native para pequenos negócios.",
+    "bio2": "Foi com o Lion X Pro, plataforma de pesquisa financiada pelo CNPq, que comecei a trabalhar com IA. Depois vieram APIs e apps mobile na Memora e a integração do nosso TMS com o SAP B1 na Sinka. Hoje, na KPIT, cuido da arquitetura frontend de uma aplicação de IA agêntica, com interfaces de streaming para fluxos LangGraph.",
     "bio3": "Em paralelo, curso pós-graduação em Engenharia de IA e mantenho produtos próprios, como o SmartVidros e o imgringo.dev.",
     "facts": {
       "base": {
