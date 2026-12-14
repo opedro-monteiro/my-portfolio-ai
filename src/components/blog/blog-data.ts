@@ -4,7 +4,7 @@
  * A post without a body renders the "in progress" state.
  */
 
-export const POST_SLUGS = ["how-i-use-ai", "archbim-architecture", "personal-rag"] as const;
+export const POST_SLUGS = ["how-i-use-ai", "archbim-architecture", "personal-rag", "llm-temperature-logits-softmax-sampling"] as const;
 
 export type PostSlug = (typeof POST_SLUGS)[number];
 
@@ -22,6 +22,12 @@ export const POSTS: readonly Post[] = [
   { slug: "how-i-use-ai", status: "published", tags: ["AI workflow", "Agents", "Claude Code"] },
   { slug: "archbim-architecture", status: "published", tags: ["Architecture", "BIM", "Autodesk APS", "AI"] },
   { slug: "personal-rag", status: "published", tags: ["RAG", "LangChain", "Neo4j", "Local LLM"] },
+  {
+    slug: "llm-temperature-logits-softmax-sampling",
+    status: "published",
+    publishedAt: "2026-12-14",
+    tags: ["LLM", "Generative AI", "AI Engineering", "Machine Learning", "NLP"],
+  },
 ];
 
 export const isPostSlug = (value: string): value is PostSlug =>

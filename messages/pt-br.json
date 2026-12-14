@@ -570,6 +570,10 @@
       "personal-rag": {
         "title": "Meu RAG pessoal com LangChain, banco vetorial e IA local",
         "summary": "Um assistente que responde sobre meu perfil: agente LangChain, índice vetorial no Neo4j, embeddings locais e Ollama no meu PC."
+      },
+      "llm-temperature-logits-softmax-sampling": {
+        "title": "O que a temperatura realmente faz dentro de um LLM: logits, softmax e amostragem",
+        "summary": "Siga um token desde os scores brutos do modelo até a palavra escrita, com números calculados, e veja por que a temperatura é um fator de escala, não um botão de criatividade."
       }
     },
     "diagram": {

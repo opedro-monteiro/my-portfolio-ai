@@ -242,6 +242,51 @@ body {
   font-family: var(--font-mono);
   font-size: 0.86em;
 }
+/* Fenced code blocks: formulas and diagrams kept as monospace text */
+.blog-prose pre {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--muted);
+  padding: 1em 1.2em;
+  line-height: 1.55;
+}
+.blog-prose pre code {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  padding: 0;
+  font-size: 0.84em;
+}
+/* GFM tables; block display lets wide tables scroll on small screens */
+.blog-prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.blog-prose th,
+.blog-prose td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.55em 1.1em 0.55em 0;
+  white-space: nowrap;
+}
+.blog-prose th:last-child,
+.blog-prose td:last-child {
+  padding-right: 0;
+}
+.blog-prose th {
+  color: var(--foreground);
+  font-weight: 600;
+  text-align: left;
+}
+.blog-prose th[align="right"],
+.blog-prose td[align="right"] {
+  text-align: right;
+}
 .blog-prose figure {
   margin-block: 2.2em;
 }
