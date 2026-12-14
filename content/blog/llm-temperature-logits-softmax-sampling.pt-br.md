@@ -39,15 +39,15 @@ Pegue o prompt "The sky is…" ("O céu está…"). Abaixo estão cinco tokens c
 
 O softmax converte um vetor de logits em uma distribuição de probabilidade:
 
-```
-P(x_i) = exp(x_i) / Σ_j exp(x_j)
-```
+<div class="blog-math">
+<math display="block"><mrow><mrow><mi>P</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow><mo>=</mo><mfrac><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow><mrow><munder><mo movablelimits="true">Σ</mo><mi>j</mi></munder><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><msub><mi>x</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow></mrow></mfrac></mrow></math>
+</div>
 
 Lendo parte por parte:
 
-- `x_i` é o logit do token que nos interessa.
-- `exp(x_i)` é e (≈ 2.718) elevado a esse logit. Isso deixa todos os valores positivos, mantém a ordem e estica as diferenças: cada ponto a mais de logit multiplica o resultado por cerca de 2.7.
-- `Σ_j exp(x_j)` é a soma dessas exponenciais sobre todos os tokens candidatos. Todos os tokens compartilham esse mesmo denominador.
+- <math><msub><mi>x</mi><mi>i</mi></msub></math> é o logit do token que nos interessa.
+- <math><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow></math> é e (≈ 2.718) elevado a esse logit. Isso deixa todos os valores positivos, mantém a ordem e estica as diferenças: cada ponto a mais de logit multiplica o resultado por cerca de 2.7.
+- <math><mrow><msub><mo>Σ</mo><mi>j</mi></msub><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><msub><mi>x</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow></mrow></math> é a soma dessas exponenciais sobre todos os tokens candidatos. Todos os tokens compartilham esse mesmo denominador.
 - Dividir por essa soma é a etapa de normalização. Cada resultado fica entre 0 e 1 e, como todos os tokens são divididos pelo mesmo total, os resultados somam exatamente 1.
 
 A saída é uma distribuição de probabilidade: um número não negativo por token, com soma 1.
@@ -65,7 +65,7 @@ Aplicado aos nossos cinco tokens (normalizando só sobre esses cinco para manter
 
 Dois detalhes merecem atenção.
 
-Primeiro, uma diferença de 3 pontos nos logits ("blue" vs. "beautiful") vira uma diferença de 20× na probabilidade, porque e³ ≈ 20.1. O softmax não é um reescalonamento linear; ele amplifica diferenças. De forma mais geral, a razão entre as probabilidades de dois tokens quaisquer é `exp(x_i − x_j)`. Guarde isso: é a chave para entender a temperatura.
+Primeiro, uma diferença de 3 pontos nos logits ("blue" vs. "beautiful") vira uma diferença de 20× na probabilidade, porque e³ ≈ 20.1. O softmax não é um reescalonamento linear; ele amplifica diferenças. De forma mais geral, a razão entre as probabilidades de dois tokens quaisquer é <math><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>x</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow></math>. Guarde isso: é a chave para entender a temperatura.
 
 Segundo, o logit negativo de "computer" não gerou uma probabilidade negativa. Gerou uma positiva muito pequena. O softmax nunca atribui exatamente zero a nenhum token, e é por isso que um modelo pode, em princípio, gerar algo improvável.
 
@@ -78,17 +78,17 @@ Segundo, o logit negativo de "computer" não gerou uma probabilidade negativa. G
 
 A temperatura é aplicada aos logits antes do softmax:
 
-```
-P(x_i) = Softmax(logit_i / T) = exp(x_i / T) / Σ_j exp(x_j / T)
-```
+<div class="blog-math">
+<math display="block"><mrow><mrow><mi>P</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow><mo>=</mo><mrow><mi>Softmax</mi><mrow><mo>(</mo><mrow><msub><mi>logit</mi><mi>i</mi></msub><mo>/</mo><mi>T</mi></mrow><mo>)</mo></mrow></mrow><mo>=</mo><mfrac><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>/</mo><mi>T</mi></mrow><mo>)</mo></mrow></mrow><mrow><munder><mo movablelimits="true">Σ</mo><mi>j</mi></munder><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><mrow><msub><mi>x</mi><mi>j</mi></msub><mo>/</mo><mi>T</mi></mrow><mo>)</mo></mrow></mrow></mrow></mfrac></mrow></math>
+</div>
 
 T é um número positivo. Cada logit é dividido por T, e então o softmax roda exatamente como antes. Nada mais muda: mesmos pesos, mesmo forward pass, mesmos logits.
 
 Por que um passo tão pequeno importa tanto? Volte à razão entre dois tokens. Com temperatura, ela fica assim:
 
-```
-P(x_i) / P(x_j) = exp((x_i − x_j) / T)
-```
+<div class="blog-math">
+<math display="block"><mrow><mfrac><mrow><mi>P</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow><mrow><mi>P</mi><mrow><mo>(</mo><msub><mi>x</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mrow><mi>exp</mi><mo>&#x2061;</mo><mrow><mo>(</mo><mrow><mrow><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>x</mi><mi>j</mi></msub><mo>)</mo></mrow><mo>/</mo><mi>T</mi></mrow><mo>)</mo></mrow></mrow></mrow></math>
+</div>
 
 - **T < 1:** dividir por T aumenta todas as diferenças entre logits. O softmax então exagera essas diferenças maiores, e a probabilidade se concentra nos tokens do topo.
 - **T = 1:** os logits ficam intactos, e você obtém a distribuição original do modelo.

@@ -258,6 +258,33 @@ body {
   padding: 0;
   font-size: 0.84em;
 }
+/* Formulas: native MathML written inline in the markdown */
+.blog-prose math {
+  color: var(--foreground);
+  font-family: math;
+}
+.blog-prose .blog-math {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--muted);
+  padding: 1em 0.8em;
+}
+.blog-prose .blog-math math {
+  font-size: 1em;
+}
+@media (min-width: 640px) {
+  .blog-prose .blog-math {
+    padding: 1.1em 1.2em;
+  }
+  .blog-prose .blog-math math {
+    font-size: 1.4em;
+  }
+}
+/* Keep numerators and denominators at full size in displayed fractions */
+.blog-prose .blog-math mfrac > * {
+  math-style: normal;
+}
 /* GFM tables; block display lets wide tables scroll on small screens */
 .blog-prose table {
   display: block;
